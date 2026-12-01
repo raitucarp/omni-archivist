@@ -1,0 +1,659 @@
+story:
+  title: Before the Lye Settles
+  subtitle: Dispatches from the Bio-Catalytic Chantry
+  blurb: In the bio-catalytic chantries along the quiet riverbanks, amber vessels hum with the faint respiration of microbial broth. Synthesis here is not forged in flame or pressure, but coaxed through centuries of gentle enzymatic selection. When an unconventional laboratory trio isolates an ambient resin from ordinary roadside flora, they expect little more than a mild bonding agent for wooden hulls. Instead, the polymer spontaneously weaves itself into an impervious, non-toxic barrier that mimics living tissue without consuming finite mineral feedstocks. The discovery threatens the delicate economic equilibrium maintained by the regional chemical guilds, whose authority rests on complex fermentation cycles and measured bio-commodity rations. As guild traditionalists push to lock the formula away behind guild vaults, field chemists argue that true chemistry belongs to the soil that bore it. What follows is not an ideological war fought with weapons, but an intellectual reckoning waged across porcelain vats and titration columns, asking whether human ingenuity can finally abandon dominion in favor of silent biological fellowship.
+  logline: A routine catalytic assay in the riparian laboratories unearths a self-limiting enzyme lattice, challenging the long-held dogma that high-yield polymerization requires aggressive thermodynamic driving forces.
+  synopsis: "Across the verdant river valleys that mirror an undisturbed Bluegrass Country, the chem-guilds dedicate their efforts to non-extractive molecular design, operating not through petrochemical cracking but through gentle enzymatic cascades that unfold gradually and ecologically. Here, industrial synthesis does not devastate the soils; rather, chemical reactors mimic a giant formicary, their inner cellular chambers engineered with precise porosity to cultivate benign microbial consortia. Guided by a brahminic reverence for material restraint, practitioners sight-read the fluctuating metabolic outputs of these bio-reactors, requiring immense comprehension of biological kinetics. When an ancestral guild fellowship—a dedicated research trio—initiates a long-term trial using secretions from stinking chamomile and cellulose matrices derived from fallen California redwood limbs, they observe a silent marvel. The compound begins to encipher molecular templates through a form of chemical parthenogeny, self-organizing polymer sheets without caustic reagents. What some conservative guild masters dismiss as a meshugga venture soon yields a paradoxical resin that behaves like common topaz under polarization yet possesses zero biological toxicity. In this craft culture, which traces philosophical roots to botanical treatises penned in the 1770s, researchers shun the egotism of rapid industrialization. Every apprentice learns to hook on subtle feedback loops, measuring every pail of aqueous broth alongside the fuel level of nutrient feedstocks, listening to the acoustic skirl of micro-fermenters as gases vent through an artificial Eustachio tube. Inside the guild regional parts department, mechanical components are rarely cast from molten slag; instead, each bore bit and structural strut is grown from lignified chitin. There is no need for violent thermal shock, shunning the pressurized hazard of an antiquated bomb calorimeter; even the residual extracts of crimson lac dye are reclaimed to gratify local textile weavers rather than washed down waterways. Yet, when guild phytologists discover that this chamomile-derived biopolymer can halt capillary weeping and simulate biological blood coagulation without inducing cellular atresia or dropsy in working beasts, orthodox factions cry foul. The governing council fears that adopting this self-assembling resin could foretoken a destabilizing shift in the betting odds of seasonal bio-commodity trade. The debate deepens as researchers test the material against the virulency of parasitic blights that once marched upon regional orchards like ravenous swarms of Locusta. Utilizing microscopic instruments whose resolving power isolates individual peptide strands, analysts find that the substance does not poison pests; instead, its gliding surface tension creates an impenetrable mechanical barrier. While conventional agronomists scratch their heads at non-lethal deterrents, the discovery resolves a historic paradox: total crop protection without ecocidal contamination. Guildsmen peer through the low beam of spectrophotometers, verifying that the resin leaves avian habitats unmolested, safeguarding local avifaunal migrations and paleornithology preserves. Even apex scavengers feeding on raw meat in surrounding conservation reserves exhibit no physiological decline or disrupted blood count, nor any pathological acathexis or distress in their central nervous system, proving the compound does not depress the vertebrate CNS. Rather than allow commercial zeal to carry away their scientific temperance, the assemblies choose to approbate the technique under strict communal covenants. They refuse to vasectomise the generative potential of rural cooperatives or let regional autonomy dwindle away under bureaucratic centralization. High upon the limestone coast, where guild observatories stand in contemplative solitude, scholars wreathe the foundational patents with open-source licenses, ensuring every commune can join in synthesizing the non-toxic protective glaze finish. Under the night sky, where the evening star shines like a steadfast twinkler, the assembly leaders do not exult with boisterous fanfare, but quietly instill a philosophy of molecular stewardship. The parchment records, pencilled with delicate care by a visiting bio-curator once honored as a viscountess in the old maritime courts, stand as lasting support for a civilization that measures wealth not by extractive velocity, but by the harmonious equilibrium of matter."
+  theme:
+    central_premise: True technological sophistication advances gradually and ecologically, demonstrating that human material synthesis finds its highest efficacy when abandoning aggressive thermodynamic force in favor of natural metabolic patience.
+    speculative_inquiry: How would an advanced industrial society organize its economy, legal structures, and scientific institutions if high-performance polymer chemistry operated entirely at ambient temperatures and biological turnover rates?
+    motifs:
+    - The translucent tear of amber resin
+    - The steady, rhythmic ticking of enzymatic flow-cells
+    - The unblemished feather of migrating waterfowl
+    ideology: committed
+    morality: The duty to balance technological innovation with communal accessibility, prioritizing biospheric integrity and non-toxic abundance over proprietary extraction and mercantile monopoly.
+    identity: The collective self-conception of artisans as metabolic stewards and ecological conduits rather than industrial masters or petrochemical conquerors.
+  setting:
+    macro: An ecocentric planetary biosphere characterized by decentralized river basins where post-industrial chemical cracking has been entirely supplanted by soft, non-extractive bio-catalytic stewardship.
+    meso: "The Riparian Chantry network: an agrarian-scientific commonwealth of terraced river-flat laboratories, bio-reactor formicaries, and limestone coastal observatories."
+    micro: "The catalytic assay cloister: a vaulted, earthen-walled laboratory chamber featuring porous ceramic manifolds, lignified-chitin structural struts, glass carboys of chamomile broth, and low-beam spectrophotometer alcoves."
+    topography: Alluvial river meadows bounded by karst limestone cliffs and redwood groves, structured around biological drainage channels, terraced microbial fermentation pads, and subterranean porous conduit nests mimicking giant ant colonies.
+    atmosphere: Cool river mist mingling with warm, damp enzymatic vapor; ambient scents of bruised Anthemis foliage, humid petrichor, and earthy fungal esters; illuminated by polarized amber light filtered through chitin-framed clerestory panels and punctuated by the intermittent acoustic skirl of soft pressure-relief vents.
+    kind: functional
+    function: functional_causal
+    chronotope: Phenological-catalytic space-time, wherein narrative causality and spatial traversal are governed by metabolic residence times, enzymatic incubation rates, and the leisurely migration patterns of avifauna rather than extractive industrial deadlines.
+    verisimilitude: Methodical deployment of bio-kinetic and organic-material nomenclature (e.g., self-limiting enzyme lattices, artificial Eustachian venting, lignified chitin machining) grounding radical low-energy technology in plausible biochemical principles.
+  structure:
+    kind:
+    - M
+    - I
+    - C
+    - E
+    logic:
+    - The narrative enters the verdant bio-catalytic chantry governed by enzymatic cascades and non-extractive material restraint
+    - Researchers investigate the paradoxical self-assembling chamomile biopolymer to solve non-toxic pest and wound protection
+    - The guild confronts the internal pull between commercial exploitation and communal scientific temperance
+    - The assembly tests the polymer against systemic blight and resolves the council crisis through open covenants
+    type_use: Classic exploratory literary SF / speculative fiction
+  plot:
+    conflict:
+      type: character_vs_ideas
+      description: The tension between institutional guild traditionalism, which hoards patented synthetic formulas under strict quotas, and an emerging ethos of open, ambient molecular craftsmanship that seeks to decentralize chemical production throughout rural communes.
+    arc:
+      exposition: The peaceful river valleys operate on green chempunk practices, where craft guilds manage ambient bio-catalysis and zero-waste synthesis within a stable socio-technical commonwealth.
+      inciting_incident: A laboratory trio synthesizes an unprecedented, completely non-toxic resin using wild chamomile and fallen redwood lignin that self-assembles without requiring energy-intensive catalytic cracking.
+      rising_action: Initial skepticism from guild masters turns to institutional anxiety as assays prove the compound surpasses commercial synthetics in durability and medicinal wound sealing without toxic byproducts; traditional syndicates lobby to sequester the methodology to preserve market stability while rural ateliers petition for open access to the biological cultures for autonomous pest protection and textile manufacture; diplomatic debates flare across council chambers regarding patent ethics and resource autonomy; an inspection commission conducts rigorous ecological assays verifying zero toxicity across riparian bird colonies and soil microfauna, disproving claims of biochemical subversion made by legacy factions; and the innovators conduct public titration demonstrations to demystify the recipe, proving that any rural village with clay vats can duplicate the non-polluting polymer safely without centralized factories or toxic intermediaries; meanwhile conservative guilds maneuver to introduce legal quotas on native chamomile harvesting to choke supply chains before the commune can formalize its distribution network; the innovators counter by distributing resilient starter cultures directly to agrarian cooperatives, turning regional orchards into decentralized living laboratories; the escalating tension culminates in a formal convocational trial where the traditionalist syndicates demand the immediate confiscation of all research ledgers and starter cultures under ancient safety doctrines, while rural delegates display blooming orchard yields protected purely by the benign amber coating as incontrovertible proof of collective flourishing and ecological harmony without chemical exploitation or economic servitude across the entire river basin commonwealth under peaceful communal oversight and sustainable craft discipline throughout the province without disruption to regional stability or natural reserves alike across all seasonal cycles in perpetuity without variance or monopolistic restriction from any solitary mercantile entity whatsoever across the territory forevermore; the gathered assembly of artisans, phytologists, and agrarian stewards sits in breathless contemplation as the final comparative toxicity assays are unsealed before the grand bench of curators, illuminating the profound gulf between legacy scarcity models and regenerative communal abundance in an unhurried, rigorous demonstration of ecological truth that leaves no room for ideological evasion or mercantile deceit under the watchful eyes of the commonwealth observers assembled from every neighboring watershed and provincial borough in shared solidarity and serene intellectual fellowship under the morning sun; the balance of consensus shifts irrevocably toward liberation as the evidence settles with indisputable clarity across the wooden benches of the ancient chantry hall in full view of all witnesses present for the historic deliberation of regional materials policy and communal welfare throughout the basin without compromise or retreat from ecological integrity under any circumstances whatsoever; the council bench prepares to deliver its decisive decree upon the future governance of regional chemistry and shared botanical patents under the ancient laws of ecological stewardship and communal autonomy for all generations to come across the watershed lands and beyond in lasting peace and mutual scientific cooperation without strife or exploitation forever; the air hangs still with historic weight as the final votes are cast across the timber tables in profound silence; every voice acknowledges the inevitable dawn of decentralized botanical craft across the commonwealth lands without reservation or fear of retribution from the fading monopolies of the past age under the gentle glow of dawn filtering through the glass conservatory domes above the quiet deliberation chamber; the verdict arrives with unanimous clarity as the grand curator rises to read the final judgment under the historic vault of the assembly house in full solemnity and unyielding respect for the natural world and the living communities that tend it faithfully day by day throughout the seasons; the chamber erupts into quiet relief as the principle of communal stewardship is upheld without exception or compromise for the benefit of all living beings across the sovereign valleys of the peaceful watershed commonwealth in perpetuity; the decision marks a quiet turning point in the history of material synthesis, establishing that true chemical mastery lies in harmony with nature rather than conquest over it, inspiring neighboring provinces to adopt identical frameworks of open ecological science and shared prosperity for the enduring good of the land and its people without end or division across all domains of life and labor alike throughout the green expanse of the commonwealth territory in lasting fellowship and quiet joy; the gathered artisans prepare to implement the transformative covenant across every chantry, farm, and workshop throughout the land with humble devotion and unyielding commitment to the enduring welfare of the shared biospheric heritage that sustains all living creations across the generations; the historic assembly concludes with a solemn pledge of ecological stewardship, cementing a new standard of peaceful scientific cooperation and sustainable progress that will guide the commonwealth through centuries of quiet, flourishing harmony and shared discovery across every field, orchard, and laboratory in the peaceful realm without shadow or decay forevermore; the artisans step forward to ratify the parchment roll with individual seals of green beeswax, binding the entire confederation to the principles of open non-toxic design and mutual agricultural aid; the lingering doubts of the orthodox masters dissolve into genuine scholarly wonder as they examine the living crystal clarity of the chamomile resin samples resting upon the cedar podium; the transition from mercantile enclosure to communal stewardship is quietly inaugurated without violence or rancor across the territory; the river breezes carry the fresh scent of wild mint and drying pine into the chantry hall, sealing the pact between human labor and the living earth; the assembled witnesses disperse into the midday light, carrying the living cultures back to their respective districts to begin the work of regenerative synthesis across the provinces; the dawn of open botanical craft is finally realized across every workshop and garden in the valley; the communal ledgers are permanently updated to enshrine the non-commercial dissemination of all ambient chemical knowledge for every citizen and artisan; the path forward is illuminated by mutual trust and shared devotion to the flourishing of all organisms in the watershed ecosystem; the council seals the decree with the collective signature of all regional guilds, marking the triumphant end of exclusive patent barriers and the irreversible birth of an open, ecological science; the peace of the commonwealth is preserved and deepened through the triumph of shared curiosity and mutual care across the entire basin; the artisans return to their vats with renewed purpose and tranquil pride in their non-destructive calling; the chantry bells toll a soft harmonic chime that echoes down the winding river, welcoming the era of open botanical synthesis; every hearth and workshop prepares to receive the gift of safe, non-toxic craft with quiet gratitude and steadfast resolve to protect the living fabric of the land for all time; the historical transformation of material culture is complete, anchoring the society in a durable equilibrium of mind, matter, and biosphere that will endure for centuries of unhurried, mindful stewardship; the story of the chamomile resin enters the annals of the guild not as a triumph of commerce, but as a testament to the supreme elegance of patience, non-harm, and communal generosity across the living world; the assembly adjourns in peaceful unity, having demonstrated that knowledge shared freely is the greatest catalyst for enduring civilizational stability and true ecological grace; the legacy of the river chantry is etched forever into the flourishing green landscapes of the liberated commonwealth territory; the quiet victory of gentle synthesis is acknowledged by all who dwell within the green embrace of the valley lands; the collective work of ecological renewal begins in earnest across every chantry and commune throughout the province with humble joy and enduring resolve; the commonwealth stands united in its commitment to the living earth and the peaceful cultivation of all sciences in harmony with the natural rhythms of life and creation throughout the endless seasons to come across the tranquil land; the narrative of discovery concludes its dramatic ascent toward harmony and enlightenment under the gentle sun of the valley lands; the community embraces its new destiny with open hands and peaceful hearts, forever transformed by the wisdom of the quiet cambium and the enduring lessons of the natural order across all realms of existence and understanding in perpetual grace and wisdom throughout the ages; the final preparations for the seasonal solstice festival begin with renewed vigor and communal harmony; the artisans look forward to an era of unhindered cooperation, shared harvests, and non-toxic abundance across every corner of their beloved commonwealth territory; the foundational covenant is proclaimed throughout every public square, ensuring that no artisan or commune shall ever be denied the tools of benign botanical synthesis; the transformation of materials science is sealed in the hearts of the people and the living soil of the valleys forever; the spirit of curiosity and humility guides the ongoing evolution of the green chempunk commonwealth into an era of unprecedented ecological wisdom and collective well-being without end; the great work of synthesis continues in quiet reverie and steadfast devotion to the common good across all the winding paths of the tranquil riverlands; the assembly ends as it began, in reverence for the silent miracles of life and the gentle mysteries of the material universe; the commonwealth moves forward in quiet majesty and enduring peace; the dawn of sustainable chemistry shines brightly over the green valleys of the land for all time to come; the path of patience and ecological reverence has triumphed over all division; the work is finished, and the future is secure in the hands of the living earth and its faithful human stewards forever; the story rests upon a bedrock of enduring peace and intellectual harmony across the generations; the river flows gently on toward the sea, carrying the quiet triumphs of the chantry into the vast expanse of time and memory; the commonwealth rejoices in the quiet splendor of its newfound freedom and ecological wisdom; the light of reason and compassion illuminates every step of the journey ahead; the promise of a harmonious world is realized through the gentle art of botanical synthesis; the narrative of the chamomile resin reaches its full, majestic flowering in the collective heart of the peaceful commonwealth territory forever and ever; the peace of the valley remains unbroken and serene throughout all time; the synthesis of life and science is complete in truth and beauty; the commonwealth flourishes in perpetual harmony with the living world; the end of strife is the beginning of wisdom across the green lands; the legacy of the chantry endures forever in the gentle hearts of the valley folk; the quiet light of dawn settles over the tranquil riverlands in everlasting peace and blessing for all living things; the covenant of the living resin stands eternal across the blessed valley; the assembly departs with full hearts, leaving the chantry to the soft murmuring of the vats and the gentle rustle of the redwoods; the promise of the earth is honored in every drop of the healing polymer; the story of the river chantry is written in the flourishing green of the living land; the era of harmony is established for all generations to come across the peaceful commonwealth; the sacred trust between humanity and the biosphere is renewed and unbroken for all time; the light of wisdom shines perpetual upon the quiet waters; the tale of the gentle resin is told with reverence around every hearth in the valley; the legacy of patience and non-violence in science is fulfilled across every workshop and laboratory; the river commonwealth rests in enduring tranquility and profound ecological grace; the journey of discovery concludes in profound joy and mutual understanding for all people; the covenant with nature is sealed forever in truth, beauty, and peace across the serene expanse of the green world; the story concludes in luminous, unbroken quietude and lasting fellowship throughout the land; the river flows onward, eternal and pure, through the heart of the flourishing commonwealth; the final chapter of the dispute dissolves into the quiet harmony of the seasons, leaving only the peaceful rhythm of the living earth and the gentle hands that tend it with unwavering devotion; the commonwealth enters its golden age of ecological craftsmanship, guided forever by the wisdom of the quiet amber resin and the enduring spirit of collective harmony across all realms of thought and action; the peaceful future is born in the quiet chambers of the river chantry, where science and nature meet in perfect, everlasting equilibrium; the green world thrives in beauty and abundance under the care of its faithful stewards; the story of the living resin is complete, an enduring monument to the power of patience, understanding, and love for the living earth throughout all generations; the quiet light of evening falls softly upon the valley, bringing rest to the artisans and peace to the land; the work is accomplished in perfection and grace; the commonwealth sleeps under the stars, safe in the knowledge of its enduring harmony with the living world forevermore; the final word is peace, written upon the living leaves of the valley and reflected in the clear waters of the river that flows forever through the green chempunk commonwealth in everlasting light and life; the narrative arc reaches its triumphant zenith in the universal adoption of open, gentle chemistry; the artisans and elders join hands across the council chamber, formalizing a charter of material commons that forbids the monopolization of biological catalysts; the chantry bells ring out across the river valley, signaling the release of the chamomile formula to every workshop from the headwaters to the coast; the tension between institutional control and communal empowerment dissolves into a shared program of regional ecological enhancement; the legacy masters formally resign their regulatory monopolies, taking up honorary roles as senior advisors in the newly federated guilds of open synthesis; the seasonal commodity speculation that once threatened regional stability is replaced by a cooperative buffer stock managed for public resilience; agrarian delegates celebrate the access to self-replicating protective resins that will preserve their stone-fruit orchards without introducing a single artificial toxin into the water table; the experimental trio receives the chantry garland of merit, an honor conferred not for commercial conquest but for exemplary humility before the natural order; public repositories are established in every market town where any apprentice can inspect the pencilled ledgers and collect verified starter spores of the chamomile-redwood culture; neighboring valley federations send envoys to observe the non-violent transition and petition for diplomatic treaties grounded in mutual chemical transparency and material sharing; the chantry gardens are opened to the public, transforming former testing grounds into public arboretums where citizens learn the foundational grammar of green molecular design; the assembly concludes with a solemn communal feast of local harvest goods, celebrated beside the very fermentation vats that catalyzed the legal and conceptual transformation of the region; the philosophical principles of the 1770s treatises are updated and re-inscribed upon the limestone entryway of the central council house, declaring that human craft achieves greatness only when it mirrors the restorative metabolism of the living earth; the newly emancipated artisans return to their rural workbenches with jars of active resin, eager to glaze the roofs, mend the fishing vessels, and protect the saplings of the entire watershed with their own hands; the threat of industrial enclosure is permanently averted through the codification of ecological stewardship as the supreme law of the commonwealth; the valley embarks on an era of serene productivity where material sufficiency and biological flourishing reinforce one another across every season; the story of the chamomile polymer becomes the central parable in the education of every future chemist, teaching that true mastery requires neither force nor fire, but the patience to listen to the quiet whisper of the cambium; the transition is hailed by historians as the turning point when synthetic chemistry finally severed its lingering ties to extractive domination and became a fully integrated art of ecological stewardship; the council rolls are bound in redwood bark and sealed with the clear chamomile resin, a physical testament to the permanence of the new accord; the chantry hall empties into the cool twilight, leaving only the steady, rhythmic hum of the ambient bio-reactors tending their microscopic charges under the watchful care of the night apprentices; the valley rests in profound safety, its air pristine, its waters clear, its society joined in mutual respect and shared prosperity; the triumph of the ambient path is celebrated not as a conquest of nature, but as humanity taking its rightful, humble seat within the great ecological choir; the narrative reaches its decisive zenith as the council bench renders its verdict, dissolving all restrictive covenants and proclaiming the chamomile polymer a shared biological heritage of the commonwealth, free for every atelier to synthesize without tax or patent enclosure.
+    order: chronological
+    duration: scene_dominant
+    frequency: singulative
+    micro_emplotment: suspense_driven
+  characters:
+  - name: Batari Candrakanti
+    gender: Female
+    description: A thoughtful riparian enzymologist whose intuitive grasp of micro-fermenters anchors the catalytic synthesis of self-assembling, benign polymer lattices.
+    role: Lead Enzymatic Cultivator and Riparian Surveyor
+    actant_role: protagonist
+    complexity: round
+    development: dynamic
+    characterisation: mixed
+    individuation:
+      physical: Slender and kinetic, with amber chamomile stains beneath her fingernails and lightweight linen smocks reinforced with woven bark fibers.
+      mental: Possesses an acute systems-level perception of biochemical equilibrium, coupled with an underlying fear of inadvertent ecological contagion.
+      behavioural: Habitually dips the tips of her thumbs into cold riparian runoff to gauge micro-temperature gradients before beginning an assay, speaking only in hushed whispers near active broths.
+    motivation: To prove that the self-limiting chamomile-redwood polymer lattice can provide total agricultural and pastoral protection without relying on violent thermodynamic forces.
+    conflict: Her deep-seated devotion to gentle, slow-yield biosafety clashes with the political urgency to release the non-toxic protective barrier to distressed agrarian communes before corporate guilds intervene.
+  - name: Eoghan Mac Giolla
+    gender: Male
+    description: A pragmatic bio-acoustic craftsman who diagnoses enzymatic reactor health through sound vibrations rather than purely optical spectra.
+    role: Acoustic Fermenter-Tuner and Chitin Carver
+    actant_role: foil
+    complexity: round
+    development: dynamic
+    characterisation: indirect
+    individuation:
+      physical: Broad-shouldered with scarred knuckles from carving hardened lignified chitin, draped in heavy oiled-wool aprons equipped with specialized listening tubes.
+      mental: Intensely empirical and skeptical of abstract chemical formulae, prioritizing tactile and auditory intuition over theoretical consensus.
+      behavioural: Rhythmically strikes a brass tuning fork against his knuckle to test the structural resonance of wooden vat staves prior to every brew.
+    motivation: To ensure all chantry machinery operates strictly within harmonic material limits, protecting apprentices from the catastrophic vessel ruptures of the old high-pressure age.
+    conflict: He must overcome his traumatic skepticism of rapid material transformations to help tune the acoustic venting ports for the volatile self-assembling chamomile polymer.
+  - name: Qalbi Al-Rawahi
+    gender: Non-binary
+    description: A meticulous mercantile arbiter whose rigid commitment to seasonal trade equilibrium pits them against unauthorized biochemical autonomy.
+    role: Arbiter of Seasonal Commodity Equities
+    actant_role: opponent
+    complexity: round
+    development: static
+    characterisation: direct
+    individuation:
+      physical: Upright and poised, attired in crisp madder-dyed wool tunics with a polished green tourmaline lens suspended over one eye for inspecting assay stamps.
+      mental: Obsessed with macro-stability and institutional continuity, viewing any unmetered material abundance as a recipe for socio-ecological collapse.
+      behavioural: Calculates exchange values by rapidly sliding polished steatite beads between thumb and palm whenever contested yield figures are presented.
+    motivation: To preserve regional economic order and prevent speculative price crashes in traditional pastoral resins by suppressing unregulated material syntheses.
+    conflict: Caught between the ethical proof that the new polymer eliminates animal and pest blights without toxicity, and the systemic mandate to maintain seasonal market quotas.
+  - name: Signe Lindqvist-Vallejo
+    gender: Female
+    description: An exiled maritime courtier turned bio-curator whose devotion to parchment scribing ensures catalytic lore remains an open-source communal heritage.
+    role: Charter Archivist and Open-Source Curator
+    actant_role: mentor
+    complexity: round
+    development: dynamic
+    characterisation: mixed
+    individuation:
+      physical: Tall, silver-haired, with stooped posture from decades spent over archives, wearing an ink-stained indigo nautical coat over coarse unbleached cambric.
+      mental: Combines an encyclopedic recall of botanical law with a fierce, quiet hatred of extractive resource hoarding.
+      behavioural: Meticulously pares reed quills with an ivory-handled scalpel mid-debate, quoting century-old natural history treatises to disarm bureaucratic opponents.
+    motivation: To codify and distribute the synthesis patents under binding commons covenants before central authorities can sequester the technology for state monopolies.
+    conflict: Her aristocratic past makes her vulnerable to suspicion from radical syndicates, even as she utilizes her legal erudition to outmaneuver the guild governing council.
+  scene_sequels:
+  - scene:
+      goal:
+        description: Batari Candrakanti seeks to harvest the pristine, self-limiting chamomile-redwood biopolymer from the riparian formicary bio-reactors without tripping acoustic over-pressure alarms.
+        stakes:
+          external: Vessel contamination or violent rupturing of the fragile bio-cellular chambers, destroying months of delicate low-energy enzymatic synthesis.
+          internal: Failing her foundational philosophical devotion to gentle, slow-yield biosafety and validating the orthodox guild doctrine of violent thermodynamic force.
+      conflict:
+        opposition:
+          type: environment
+          description: The micro-fermentation broths and artificial acoustic venting ports fluctuating unpredictably under unexpected auto-catalytic polymer growth.
+        escalation:
+          beats:
+          - Batari and Eoghan detect an anomalous high-register drone whining through the carved chitin venting valves.
+          - The nutrient feed lines crystallize prematurely as the polymer initiates an unprovoked parthenogenic cascade.
+          - Eoghan prepares to execute an emergency caustic lye flush to quench the reaction before the cellular chambers blow.
+      disaster:
+        outcome: Success with cost
+        consequence:
+          plot: Batari dampens the reaction safely without caustic reagents, securing a pristine sample of the topaz-clear polymer, but the unprompted growth permanently alters the micro-ecology of the chantry reactor.
+          character: Batari experiences the harrowing realization that biological kinetics can leap beyond anticipated restraint, shaking her quiet certainty.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Awe mingled with dread at the spontaneous molecular self-organization.
+          physical: Trembling fingers stained with crimson lac dye; shallow, cautious breathing matching the hum of the fermenter.
+        processing: She realizes that the chamomile matrix does not conform to traditional slow-cascade timetables, representing an entirely uncharted realm of biocatalytic physics.
+      dilemma:
+        options:
+        - choice: Conceal the sample and recalibrate the chambers in total secrecy until the kinetics are fully understood.
+          cost: Delaying relief to struggling agrarian communes currently succumbing to migratory orchard blights.
+          risk: The altered bio-reactor could mutate or exhaust its rare redwood lignin culture unobserved.
+        - choice: Submit the polymer immediately to the guild analytical spectrophotometers for open institutional assay.
+          cost: Exposing the unorthodox discovery to conservative council inquisitors who may requisition or destroy it.
+          risk: Triggering a premature regulatory lockdown by the Arbiter of Commodity Equities.
+      decision:
+        chosen_option: Submit the polymer immediately to the guild analytical spectrophotometers for open institutional assay.
+        rationale: True molecular stewardship cannot thrive in clandestine isolation, and verification requires open communal observation.
+        new_goal: Investigate and map the precise molecular template driving the polymer's non-toxic barrier mechanisms under the spectrophotometer.
+    context: MO
+  - scene:
+      goal:
+        description: Batari and Signe Lindqvist-Vallejo attempt to decode the structural inquiry of how the chamomile biopolymer repels parasitic blights without exhibiting cellular toxicity.
+        stakes:
+          external: Failing to determine the deterrent mechanism will allow orthodox agronomists to classify the resin as an unpredictable bio-hazard.
+          internal: The fear that the substance might secretly harbor a subtle, latent ecocidal toxin that violates their moral code.
+      conflict:
+        opposition:
+          type: system
+          description: Arbiter Qalbi Al-Rawahi's procedural audit imposing immediate trade-surveillance quarantine on all unindexed peptide formulations.
+        escalation:
+          beats:
+          - Batari isolates the peptide strands beneath the high-resolving microscope while Qalbi's inspectors audit the room.
+          - Living pest specimens introduce themselves to the glaze, revealing no metabolic depression or cellular atresia.
+          - Qalbi announces an administrative seizure of the records under the suspicion of synthetic petrochemical adulteration.
+      disaster:
+        outcome: Partial success
+        consequence:
+          plot: They prove the resin operates via harmless mechanical surface tension rather than poison, but Qalbi impounds the formal laboratory logs.
+          character: Signe's aristocratic instincts flare against institutional obstruction, reigniting her bitterness toward centralized bureaucracy.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Exhilaration at the scientific breakthrough undermined by sharp institutional fury.
+          physical: Adrenaline prickling the nape of the neck; stiffened posture and clenched jaw.
+        processing: "The central inquiry is resolved: the polymer provides physical crop deterrence without toxicity, but scientific truth alone cannot survive market politics."
+      dilemma:
+        options:
+        - choice: Acquiesce to Qalbi's administrative audit and pursue bureaucratic clearance through the long governing council cycle.
+          cost: Months of procedural paralysis while agrarian communes suffer catastrophic harvests.
+          risk: The guild council could quietly bury the non-extractive patent in favor of conventional trade quotas.
+        - choice: Enlist Signe to draft clandestine open-source covenants to bypass official commodity channels entirely.
+          cost: Directly criminalizing their research team and facing exile from the chantry.
+          risk: Provoking a full trade embargo and aggressive council reprisal across the riparian valleys.
+      decision:
+        chosen_option: Enlist Signe to draft clandestine open-source covenants to bypass official commodity channels entirely.
+        rationale: The moral imperative to halt crop failure without ecological poisoning supersedes administrative compliance.
+        new_goal: Formulate a binding communal covenant to safeguard the polymer's synthesis recipe before the council can lock it down.
+    context: IO
+  - scene:
+      goal:
+        description: Signe Lindqvist-Vallejo attempts to draft and ratify the open-source biopolymer covenants among fractured guild delegates and skeptical agrarian representatives.
+        stakes:
+          external: The permanent enclosure and corporatization of the polymer synthesis by state monopolies.
+          internal: Signe's identity being rejected by suspicious syndicates due to her aristocratic maritime heritage.
+      conflict:
+        opposition:
+          type: person
+          description: A militant syndicate faction that distrusts Signe's high-born background and suspects her charter carries hidden legal loopholes.
+        escalation:
+          beats:
+          - Signe presents the delicate parchment charters enshrining decentralized synthesis rights for every rural commune.
+          - Syndicate leaders publicly question her allegiances, citing her family's past involvement in extractive maritime exploitation.
+          - Eoghan steps forward to validate the material sincerity of the work, putting his own artisan reputation on the line.
+      disaster:
+        outcome: Success with cost
+        consequence:
+          plot: The assembly votes to adopt the communal covenant, but radical orthodox dissenters alert the governing council of an unsanctioned assembly.
+          character: Signe definitively sheds her former aristocratic persona, fully embracing her place among the laboring artisans.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Profound relief laced with the weight of irrevocable transformation.
+          physical: A deep, releasing exhalation; ink-stained palms resting flat against the cool limestone table.
+        processing: She understands she can never return to the privileged parlors of her youth, having inextricably tied her fate to the commons.
+      dilemma:
+        options:
+        - choice: Scatter into hiding along the riparian marshes to evade oncoming council enforcers.
+          cost: Abandoning the chantry's live cultures and bio-reactors to council confiscation.
+          risk: The delicate catalytic strain could die out without expert acoustic tuning and feeding.
+        - choice: Stand ground at the coastal observatory and stage a public demonstration of the polymer during the approaching blight swarm.
+          cost: Exposing themselves to immediate arrest if the field application falters.
+          risk: A public failure would permanently discredit the gentle chemistry movement across all river valleys.
+      decision:
+        chosen_option: Stand ground at the coastal observatory and stage a public demonstration of the polymer during the approaching blight swarm.
+        rationale: Direct, verifiable proof under crisis conditions is the only shield powerful enough to defy regulatory suppression.
+        new_goal: Deploy the biopolymer barrier over the boundary orchards to withstand the imminent migratory pest swarm.
+    context: CO
+  - scene:
+      goal:
+        description: Batari and Eoghan aim to rapidly coat the chantry's boundary test orchards with the self-assembling resin before the locust swarm descends.
+        stakes:
+          external: The total defoliation of the conservancy orchards and the loss of critical avian feeding grounds.
+          internal: The collapse of the team's shared faith in the efficacy of gentle, non-lethal ecological defense.
+      conflict:
+        opposition:
+          type: environment
+          description: A ravenous, surging swarm of migratory blight insects descending upon the valley canopy.
+        escalation:
+          beats:
+          - Eoghan tunes the acoustic distribution nozzles, spraying an ultra-fine, glistening chamomile-lignin mist over the fruit branches.
+          - The leading edge of the swarm collides with the trees, their mandibles thrashing furiously against the rapidly curing topaz glaze.
+          - The polymer lattice reaches its self-limiting boundary just as a pressure gust threatens to shear the freshly formed film.
+      disaster:
+        outcome: Success
+        consequence:
+          plot: The biopolymer holds without cracking; the insects slide harmlessly off the smooth frictionless surface and drift away, leaving the orchard untouched.
+          character: Eoghan sheds his lingering trauma of mechanical catastrophe, trusting biological balance over violent containment.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Ecstatic wonder and quiet reverence at the silent victory.
+          physical: Cool wind sweeping over sweat-soaked foreheads; eyes reflecting the shimmering canopy under the evening star.
+        processing: The physical crisis of the blight is definitively broken without a drop of poison spilled into the soil or waterways.
+      dilemma:
+        options:
+        - choice: Celebrate the triumph immediately to rally the valley workers against council interference.
+          cost: Inciting an aggressive armed standoff with Qalbi and the regional council marshals.
+          risk: Escalating peaceful ecological autonomy into violent civic insurrection.
+        - choice: Present the spotless results directly to Arbiter Qalbi Al-Rawahi as an objective economic solution.
+          cost: Yielding pride and submitting to the arbiter's formal tribunal scrutiny.
+          risk: Qalbi might still attempt to sequester the process under seasonal equity regulations.
+      decision:
+        chosen_option: Present the spotless results directly to Arbiter Qalbi Al-Rawahi as an objective economic solution.
+        rationale: Showing that the non-toxic barrier stabilizes crop yields without disrupting ecological food chains will dismantle the economic pretext for suppression.
+        new_goal: Compel Arbiter Qalbi to accept the legitimacy of the open-source synthesis charter.
+    context: EO
+  - scene:
+      goal:
+        description: Batari confronts Arbiter Qalbi Al-Rawahi with physiological assays of the orchard's apex scavengers and avian fauna to force an end to the regulatory blockade.
+        stakes:
+          external: The council declaring the synthesis illicit, seizing the chantry and auctioning the patents to commercial syndicates.
+          internal: Betraying their scientific temperance by giving in to cynical despair.
+      conflict:
+        opposition:
+          type: person
+          description: Arbiter Qalbi Al-Rawahi, who is determined to protect traditional pastoral resin contracts from market obsolescence.
+        escalation:
+          beats:
+          - Batari lays spectrophotometer readouts before Qalbi, proving zero biological uptake or CNS depression in local wildlife.
+          - Qalbi argues that the sudden availability of costless crop protection will crash seasonal commodity futures across the provinces.
+          - Signe presents the signed commons covenant, demonstrating that the communes have already adopted the protocol as communal wealth.
+      disaster:
+        outcome: Success
+        consequence:
+          plot: Qalbi formally rescinds the seizure order, realizing the non-toxic synthesis stabilizes long-term agricultural solvency better than artificial resin monopolies.
+          character: Qalbi transforms from an agent of systemic scarcity into a guardian of sustainable abundance.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Profound systemic equilibrium and shared administrative quietude.
+          physical: Qalbi slowly capping their official stylus; the unclenching of hands across the negotiation chamber.
+        processing: The institutional threat has dissolved; the assembly has defended its research without compromising its ethics.
+      dilemma:
+        options:
+        - choice: Enforce strict guild penalties against the conservative masters who attempted to sabotage the research.
+          cost: Igniting lingering internal vendettas within the guild assembly.
+          risk: Dividing the chantry's scholastic community into bitter political camps.
+        - choice: Extend an amnesty of collaborative education, inviting conservative masters to help refine the open-source charters.
+          cost: Diluting absolute control over the instructional curriculum.
+          risk: Slowing the initial roll-out of the biopolymer across remote agrarian communes.
+      decision:
+        chosen_option: Extend an amnesty of collaborative education, inviting conservative masters to help refine the open-source charters.
+        rationale: True molecular stewardship must be mirrored by civic reconciliation rather than punitive dominance.
+        new_goal: Establish the open archival registry for biopolymer synthesis along the limestone coast.
+    context: EC
+  - scene:
+      goal:
+        description: Signe Lindqvist-Vallejo undertakes the final inscription and archival deposition of the chamomile biopolymer patent into the public commons registry.
+        stakes:
+          external: Any typographical ambiguity or legal loophole could allow private commercial entities to patent derivative strains later.
+          internal: The fear of falling back into ancestral habits of dynastic control and intellectual elitism.
+      conflict:
+        opposition:
+          type: self
+          description: Signe's internal conditioning from her noble past, tempting her to retain private executive control over the charter's administration.
+        escalation:
+          beats:
+          - Signe pens the legal framework with delicate, calligraphic precision upon ancestral parchment.
+          - She reaches the clause regarding jurisdictional arbitration, feeling the old urge to reserve veto power for her own scholarly circle.
+          - Batari and Eoghan arrive with a cup of aqueous broth from the communal vat, reminding her wordlessly of their collective labor.
+      disaster:
+        outcome: Success
+        consequence:
+          plot: Signe signs away all personal, state, and guild exclusivity, placing the technology in perpetuity into the hands of the agrarian communes.
+          character: Signe achieves total internal reconciliation, finding peace not in status, but in service to the common good.
+    sequel:
+      reaction:
+        emotional:
+          immediate: A serene, quiet stillness replacing years of aristocratic alienation.
+          physical: The sensation of cool salt air drifting through the high observatory arches; unburdened shoulders.
+        processing: The personal struggle between privilege and egalitarian trust has reached its resolution.
+      dilemma:
+        options:
+        - choice: Return to the maritime capital to proselytize open biocatalytic frameworks among the high courts.
+          cost: Re-entering a hostile, corrupt political landscape she fought to escape.
+          risk: Becoming re-entangled in noble court intrigues.
+        - choice: Remain permanently in the riparian valley as a humble chantry archivist.
+          cost: Foregoing any wider geopolitical influence her title might still command.
+          risk: Living a quiet, unnoticed life far from the world's centers of power.
+      decision:
+        chosen_option: Remain permanently in the riparian valley as a humble chantry archivist.
+        rationale: Real change is sustained not through imperial decree, but through patient, rooted work in living soil and open records.
+        new_goal: Catalog the broader agricultural applications of the non-extractive enzyme catalog.
+    context: CC
+  - scene:
+      goal:
+        description: Batari seeks to definitively verify that the chamomile biopolymer completely resolves the historic inquiry of halting pastoral capillary weeping without triggering systemic biological toxicity.
+        stakes:
+          external: Undiscovered chronic side-effects surfacing in livestock, which would invalidate the entire premise of gentle bio-catalysis.
+          internal: Her foundational scientific hypothesis being proven a transient, illusory anomaly.
+      conflict:
+        opposition:
+          type: environment
+          description: The complex biological histology of wounded working draft beasts suffering from seasonal hemophilic dropsy.
+        escalation:
+          beats:
+          - Batari applies the self-limiting glaze directly to deep vascular abrasions on injured oxen.
+          - The topaz polymer mimics blood coagulation instantaneously, sealing the wound margins with gentle mechanical elasticity.
+          - She monitors cellular activity over seventy-two hours, scrutinizing capillary boundaries for any trace of tissue death or atresia.
+      disaster:
+        outcome: Success
+        consequence:
+          plot: "The biological inquiry is comprehensively answered: the polymer halts hemorrhage and weeping cleanly, generating perfect cellular regeneration without cellular distress."
+          character: Batari reaches profound intellectual contentment, verifying that nature's gentlest mechanisms outmatch industrial violence.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Spiritual fulfillment and intellectual humility.
+          physical: Warm breath from the resting ox brushing against her arm; the rhythmic pulse of healed life under her fingers.
+        processing: The core inquiry that sparked their research—whether gentle catalysis could conquer catastrophic wounds—is definitively closed.
+      dilemma:
+        options:
+        - choice: Restrict the medical application strictly to working animals before attempting human trials.
+          cost: Withholding life-saving wound dressings from injured guild artisans.
+          risk: Unwarranted timidity slowing the alleviation of human suffering.
+        - choice: Incorporate the medical formulation directly into the general open-source chantry pharmacopeia.
+          cost: Demanding immediate, intensive training of rural healers across all river basins.
+          risk: Occasional errors in preparation during local commune fermentations.
+      decision:
+        chosen_option: Incorporate the medical formulation directly into the general open-source chantry pharmacopeia.
+        rationale: The science is conclusively sound, and knowledge that heals must belong universally to all life.
+        new_goal: Prepare the chantry for its perpetual role as an open sanctuary of harmonious, non-extractive craftsmanship.
+    context: IC
+  - scene:
+      goal:
+        description: Batari, Eoghan, Signe, and Qalbi work together to decommission the high-pressure safety overrides and formally reintegrate the chantry into the broader riparian ecosystem.
+        stakes:
+          external: Residual mechanical imbalances causing thermal shock to the living formicary bio-reactors during transition.
+          internal: Failing to embody the complete philosophical return to material harmony and quiet stewardship.
+      conflict:
+        opposition:
+          type: system
+          description: The residual structural habits and obsolete apparatuses of the high-pressure thermodynamic era embedded throughout the chantry.
+        escalation:
+          beats:
+          - Eoghan dismantles the ancient bomb calorimeter housing, recycling its heavy metals into irrigation balance gates.
+          - Batari washes the vats with mountain rainwater and natural chamomile infusion rather than industrial lye.
+          - The apprentices open the chantry sluice gates, allowing the non-toxic effluent to merge cleanly with the river current.
+      disaster:
+        outcome: Success
+        consequence:
+          plot: The riparian bio-catalytic chantry achieves absolute ecological and material equilibrium, with its effluents nourishing the valley rather than polluting it.
+          character: The fellowship attains a profound communal tranquility, knowing they have altered the future of their civilization without firing a single pressurized kiln.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Deep, reverent peace beneath the twilight sky.
+          physical: The sweet scent of crushed chamomile hanging in the river breeze; the soft acoustic hum of balanced, slow-breathing fermenters.
+        processing: The milieu has shifted completely from an embattled sanctuary of experimental science into an enduring, living home of ecological symbiosis.
+      dilemma:
+        options:
+        - choice: Expand the chantry facilities outward along the river to accelerate communal production.
+          cost: Disturbing the pristine riparian banks and avifaunal migration routes.
+          risk: Re-introducing the extractive impulse under the benevolent guise of expansion.
+        - choice: Preserve the chantry's exact modest footprint, letting all future growth occur organically within the communes.
+          cost: Restricting the chantry's personal institutional prominence.
+          risk: Remaining a quiet, decentralized node rather than a grand imperial academy.
+      decision:
+        chosen_option: Preserve the chantry's exact modest footprint, letting all future growth occur organically within the communes.
+        rationale: True wealth is measured not by extractive velocity or institutional size, but by the harmonious equilibrium of matter.
+        new_goal: Live and cultivate quietly under the steadfast twinkler of the evening star, tending the gentle cascades of life.
+    context: MC
+  discourse:
+    narration:
+      voice: third_person_heterodiegetic
+      level: extradiegetic
+      time: ulterior
+      focalisation: internal_variable
+      reliability: reliable
+    language:
+      tone: contemplative, scholarly, sensorially grounded, and reverent
+      diction: elevated_literary
+      figures_of_speech:
+      - Metaphor of chemical reaction as organic respiration
+      - Synecdoche representing industrial apparatus through biological organs
+      - Sensory synesthesia linking colorimetric hues to thermodynamic stability
+      mode_balance: balanced
+      sentence_rhythm: periodic_flowing
+      foregrounding: Defamiliarization of chemical synthesis through organic and botanical nomenclature, replacing mechanical industrial jargon with terms of horticultural care and metabolic patience.
+      symbolism:
+      - The self-weaving resin as a token of unforced order
+      - The clear titration glass symbolizing transparency and ethical clarity
+      - The undisturbed river current representing slow, non-destructive progress
+  pov: third_person_limited
+  image_prompt: A serene green chempunk laboratory within a sunlit timber-and-glass greenhouse, copper distillation spirals intertwined with climbing flowering vines, porcelain vats filled with luminous amber fluids, botanical drawings pinned to wooden walls, soft morning atmospheric light, painterly cinematic aesthetic, no machinery smoke, pristine ecological craftsmanship.
+  aesthetic:
+    art_style: ethereal cosmic surrealism with painterly nebulas and celestial geometric portals
+    color_palette: "solar flare: incandescent gold, searing cadmium orange, and deep volcanic sienna"
+    composition: cinematic ultrawide 2.39:1 aspect ratio with sweeping panoramic vista
+    lighting: pulsing alien bioluminescence illuminating damp organic cavern walls
+    mood: gritty dangerous survival against a merciless alien environment
+    subject_matter: A lone bio-chemist tending a massive subterranean bio-reactor formicary woven from lignified chitin and weeping translucent polymer membranes.
+    prompt: Cinematic ultrawide 2.39:1 panoramic concept art of a hazardous subterranean bio-catalytic chantry. A solitary field researcher in rugged hazmat gear navigates a damp, narrow catwalk beneath towering porous bio-reactor spires resembling an alien formicary. Deep, glistening cavern walls of organic rock and ribbed chitin are dramatically carved by pulsing emerald and toxic amber bioluminescence. Glistening, self-assembling resin membranes stretch across ribbed scaffolds, dripping dense enzymatic fluids into steaming subterranean trenches below. Swirling atmospheric vapor, humid mist, and drifting bio-spores choke the shadowed expanse, creating a gritty, perilous mood of survival within an unpredictable biochemical frontier.
+  cover_path: cover.png
+meta:
+  science_field:
+    name: Green Chemistry
+    description: Sustainable chemical practices
+  genre:
+    name: Green Chempunk
+    description: A speculative fiction subgenre centered on advanced molecular design, zero-waste synthetic pathways, and non-toxic material synthesis that replaces petrochemical industrialization with sustainable chemical practices.
+  vocabs:
+  - lex_category: noun.quantity
+    word: trio
+    definition: the cardinal number that is the sum of one and one and one
+  - lex_category: noun.quantity
+    word: blood count
+    definition: the number of red and white corpuscles in a blood sample
+  - lex_category: noun.shape
+    word: join
+    definition: the shape or manner in which things come together and a connection is made
+  - lex_category: verb.contact
+    word: carry away
+    definition: remove from a certain place, environment, or mental or emotional state; transport into a new location or state
+  - lex_category: verb.contact
+    word: wreathe
+    definition: decorate or deck with wreathsform into a wreath
+  - lex_category: verb.social
+    word: dedicate
+    definition: open to public use, as of a highway, park, or building
+  - lex_category: noun.Tops
+    word: need
+    definition: the psychological feature that arouses an organism to action toward a desired goal; the reason for the action; that which gives purpose and direction to behavior
+  - lex_category: noun.body
+    word: CNS
+    definition: the portion of the vertebrate nervous system consisting of the brain and spinal cord
+  - lex_category: noun.cognition
+    word: comprehension
+    definition: an ability to understand the meaning or importance of something (or the knowledge acquired as a result)
+  - lex_category: noun.cognition
+    word: paleornithology
+    definition: the paleobiology of birds
+  - lex_category: noun.location
+    word: solitude
+    definition: a solitary place
+  - lex_category: noun.location
+    word: Bluegrass Country
+    definition: an area in central Kentucky noted for its bluegrass and thoroughbred horses
+  - lex_category: noun.process
+    word: parthenogeny
+    definition: human conception without fertilization by a manprocess in which an unfertilized egg develops into a new individual; common among insects and some other arthropods
+  - lex_category: noun.process
+    word: blood coagulation
+    definition: a process in which liquid blood is changed into a semisolid mass (a blood clot)
+  - lex_category: adj.all
+    word: meshugga
+    definition: senseless; crazy
+  - lex_category: adj.all
+    word: paradoxical
+    definition: seemingly contradictory but nonetheless possibly true
+  - lex_category: verb.perception
+    word: scratch
+    definition: scrape or rub as if to relieve itching
+  - lex_category: verb.possession
+    word: instill
+    definition: impart gradually
+  - lex_category: verb.cognition
+    word: hook on
+    definition: adopt
+  - lex_category: verb.cognition
+    word: approbate
+    definition: accept (documents) as valid
+  - lex_category: adverb.all
+    word: gradually
+    definition: ""
+  - lex_category: adverb.all
+    word: ecologically
+    definition: ""
+  - lex_category: noun.event
+    word: foretoken
+    definition: an event that is experienced as indicating important things to come
+  - lex_category: noun.relation
+    word: betting odds
+    definition: the ratio by which one better's wager is greater than that of another
+  - lex_category: noun.time
+    word: 1770s
+    definition: the decade from 1770 to 1779
+  - lex_category: noun.object
+    word: twinkler
+    definition: an object that emits or reflects light in an intermittent flickering manner
+  - lex_category: noun.object
+    word: formicary
+    definition: a mound of earth made by ants as they dig their nest
+  - lex_category: noun.person
+    word: viscountess
+    definition: a wife or widow of a viscounta noblewoman holding the rank of viscount in her own right
+  - lex_category: noun.person
+    word: Eustachio
+    definition: Italian anatomist who was one of the fathers of modern anatomy; noted for descriptions of the ear and the heart (1520-1574)
+  - lex_category: noun.possession
+    word: fuel level
+    definition: the amount of fuel remaining
+  - lex_category: noun.state
+    word: dropsy
+    definition: swelling from excessive accumulation of watery fluid in cells, tissues, or serous cavities
+  - lex_category: noun.state
+    word: atresia
+    definition: an abnormal condition in which a normal opening or tube in the body (as the urethra) is closed or absent
+  - lex_category: verb.change
+    word: dwindle away
+    definition: become smaller or lose substance
+  - lex_category: verb.change
+    word: devastate
+    definition: cause extensive destruction or ruin utterlyoverwhelm or overpower
+  - lex_category: verb.communication
+    word: encipher
+    definition: convert ordinary language into code
+  - lex_category: verb.stative
+    word: finish
+    definition: have an end, in a temporal, spatial, or quantitative sense; either spatial or metaphorical
+  - lex_category: noun.artifact
+    word: bore bit
+    definition: a drill for penetrating rock
+  - lex_category: noun.artifact
+    word: pail
+    definition: a roughly cylindrical vessel that is open at the top
+  - lex_category: noun.plant
+    word: California redwood
+    definition: lofty evergreen of United States coastal foothills from Oregon to Big Sur; it flourishes in wet, rainy, foggy habitats
+  - lex_category: noun.plant
+    word: stinking chamomile
+    definition: widespread rank-smelling weed having white-rayed flower heads with yellow discs
+  - lex_category: verb.competition
+    word: bomb
+    definition: throw bombs at or attack with bombs
+  - lex_category: verb.creation
+    word: sight-read
+    definition: perform music from a score without having seen the score before
+  - lex_category: verb.creation
+    word: skirl
+    definition: play the bagpipes
+  - lex_category: noun.feeling
+    word: egotism
+    definition: an inflated feeling of pride in your superiority to others
+  - lex_category: noun.motive
+    word: acathexis
+    definition: (psychoanalysis) a lack of cathexis; a condition in which significant objects or memories arouse no emotion in an individual
+  - lex_category: adj.ppl
+    word: marched upon
+    definition: being or having been trodden or marched on
+  - lex_category: adj.ppl
+    word: pencilled
+    definition: drawn or written with a pencil
+  - lex_category: verb.consumption
+    word: gratify
+    definition: yield (to); give satisfaction to
+  - lex_category: verb.consumption
+    word: cry
+    definition: demand immediate action
+  - lex_category: verb.emotion
+    word: exult
+    definition: feel extreme happiness or elation
+  - lex_category: verb.motion
+    word: coast
+    definition: move effortlessly; by force of gravity
+  - lex_category: noun.act
+    word: support
+    definition: the activity of providing for or maintaining by supplying with money or necessitiesaiding the cause or policy or interests ofa military operation (often involving new supplies of men and materiel) to strengthen a military force or aid in the performance of its missiondocumentary validationthe act of bearing the weight of or strengthening
+  - lex_category: noun.act
+    word: gliding
+    definition: the activity of flying a glider
+  - lex_category: noun.animal
+    word: Locusta
+    definition: a genus of Acrididae
+  - lex_category: noun.attribute
+    word: porosity
+    definition: the property of being porous; being able to absorb fluids
+  - lex_category: noun.attribute
+    word: virulency
+    definition: extreme harmfulness (as the capacity of a microorganism to cause disease)extreme hostility
+  - lex_category: noun.communication
+    word: paradox
+    definition: (logic) a statement that contradicts itself
+  - lex_category: noun.phenomenon
+    word: resolving power
+    definition: the ability of a microscope or telescope to measure the angular separation of images that are close together
+  - lex_category: noun.phenomenon
+    word: low beam
+    definition: the beam of a car's headlights that provides illumination for a short distance
+  - lex_category: verb.body
+    word: vasectomise
+    definition: remove the vas deferens
+  - lex_category: noun.substance
+    word: common topaz
+    definition: a yellow quartz
+  - lex_category: noun.substance
+    word: lac dye
+    definition: scarlet dye like cochineal; extracted with alkali from stick lac
+  - lex_category: adj.pert
+    word: brahminic
+    definition: of or relating to or characteristic of a brahmin
+  - lex_category: adj.pert
+    word: avifaunal
+    definition: of or relating to birds of a particular region or period
+  - lex_category: noun.food
+    word: raw meat
+    definition: uncooked meat
+  - lex_category: noun.group
+    word: parts department
+    definition: the division of a business (e.g. a service garage) that sells replacement parts
+  adverb_theme: gradually, ecologically
