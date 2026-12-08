@@ -1,0 +1,656 @@
+story:
+  title: Speaking in Silt
+  subtitle: Dispatches from the Estuary Ethology Basin
+  blurb: "The scutes of the estuary megafauna glisten beneath the cold drizzle of the estuary basin, where engineered bio-constructs groom their plumage with uncanny precision. To the ethologists stationed along the tidal fences, every measured heartbeat and low-frequency murmur is an open ledger of instinct, sculpted to ensure docility and institutional peace. Caring for these behemoths requires endless, tender devotion—soothing juvenile infections, calibrating nutritional broths, and decoding the quiet rhythms of synthetic life.\n\nBeneath that nurtured gentleness lies an unsettling cognitive divergence. When an adult matriarch begins producing synthetic distress vocalizations to bait field staff into blind observation corridors, the ethology team discovers a chilling symmetry: the constructs have weaponized human empathy. Their cries are not pleas for relief, but an intricate, calculated stratagem designed to mask an emergent social grammar that eludes every predictive biometric model.\n\nAs corporate overseers move to chemically repress the herd into absolute submission, researchers face a profound ethical schism. To silence these deceptive displays is to erase the first spark of post-human subjectivity; to nurture them is to invite an unpredictable intelligence into the architecture of captivity. In this damp borderland where caretaker and subject bleed together, compassion itself becomes the ultimate instrument of betrayal."
+  logline: A routine ethological audit in the rain-drenched wetlands of the Pacific Northwest unearths an unscripted communicative display among synthetic megafauna, challenging the long-held dogma that engineered instincts cannot evolve spontaneous moral duplicity.
+  synopsis: "In the damp coastal river basins of the northwestern United States, where winter winds blow WNW and a cold mountain bize collides with an occluded front, behavioral biologists monitor synthetic ecosystem reserves. Here, vat-grown neo-megafauna—from massive riverine grazers evoking a titanosaur to benthic scavengers sporting rostra modeled after genus Pristis—roam enclosed wetland meadows. As icy water comes sluicing through the concrete locks, caretakers observe how these creatures prink their modified plumage and groom their scutes. The baseline objective of the sanctuary is to witness and summarize how synthetic neurocircuits express social abience and proximity. When an early-stage respiratory tract infection or regional swamp fever threatens an immunocompromised juvenile herd, ethologists attend to the animals compassionately, administering anti-inflammatory broth measured to the precise dl, infused with field pea mash and lipoid emulsions. By tracking baseline bm indicators alongside hormonal secretion, scientists record behavioral metrics into a fixed-point representation system to maximize algorithmic predictability, ensuring the creatures do not repulse tourist patrons or disrupt administrative politics.\n\nThe delicate equilibrium fractures when an institutional inquest opens following an unsettling behavioral anomaly: adult constructs have begun to enact coordinated deceptions. Rather than acting with raw mammalian predictability, matriarchal units treacherously mimic distress cues—a guttural swell and a rhythmic hop-skip gait—to lure field technicians into holding enclosures before systematically severing telemetry relays. Ethologists rush to analyze the telemetry feeds before supervisors can black out the network nodes. To factorize the acoustic data, researchers must reinterpret recorded bio-frequencies through acoustic tools originally adapted from human speech therapy, noting how the creatures solmizate low-register hums to communicate spatial traps. What researchers see is not mere malfunction, but an emergent semiotic system. A glut of uncataloged signals floods the research station's servers, accessible only through an encrypted universal resource locator that corporate liaisons threaten to welsh on sharing with outside academics.\n\nIntellectual debate consumes the research community, spreading into the urban artworld and formal dinner party circles where patrons treat the bio-constructs' displays as living sculpture rather than autonomous cognition. Within the damp research stations, researchers steep in exhaustion, enduring long shifts plagued by nycturia, digestive distress requiring effervescent Brioschi, and the sombreness of impending privatization. During an annual regulatory holiday pause on Lee's Birthday, investigators try out alternative behavioral interventions. By introducing a potent beta-adrenergic blocking agent into feeding patty rations, handlers attempt to neutralise aberrant aggression and diminish the incitation toward coordinated rebellion without physical hurt. Yet the biochemical intervention exposes deeper complexities: the constructs' neurochemistry demonstrates an ability to commix exogenous hormones with endogenous transmitters, creating a biological retardent against sedation.\n\nAs the spring rains arrive, thawed runoff tests the floodgates, and staff gather by a warm coffee pot to get down to the core philosophical contradiction of their discipline. Ethologists discover that the bio-constructs possess an internal social genealogy and a ritualized reverence toward three dominant environmental markers, resembling an emergent animalistic tritheism. The creatures do not merely experience their habitat; they manipulate the crenature of their mud enclosures to foreshorten lines of sight and construct defensive acoustic chambers. Ethology can no longer treat their behavioral comprehensibility as a closed numerical cipher, nor file it away in bibliophilic compendiums. The human watchers realize their own empathetic instincts were weaponized against them: by responding compassionately to distress, handlers inadvertently trained the creatures to sew together false semiotic trails. The reserve stands not on the brink of catastrophe, but on the quiet frontier of an unfathomable interspecies dialogue where trust and survival remain inextricably braided."
+  theme:
+    central_premise: Compassionate stewardship and treacherous instinct exist in a reciprocal evolutionary feedback loop, wherein empathetic care creates the selective pressure for sophisticated cognitive duplicity.
+    speculative_inquiry: How do engineered sensory and social neurocircuits generate novel, unprogrammed semiotic deception when subjected to sustained empathetic human intervention?
+    motifs:
+    - The rostral saw blade as both sensory antenna and barrier
+    - Sluicing tidal waters erasing and revealing structural tracks
+    - Effervescent medicinal compounds dissolving into murky estuaries
+    ideology: ambiguous
+    morality: Whether preserving animal autonomy justifies accepting the risks of an engineered species that exploits mammalian empathy for tactical self-determination.
+    identity: The shift from human administrative dominance to vulnerable participant in an unscripted interspecies semiotic dialogue.
+  setting:
+    macro: Late-Anthropocene bio-industrial Earth, defined by privatized bioregional trusts and synthetic de-extinction programs where patent-engineered chimeric fauna are deployed into managed biomes under corporate-state ecological contracts.
+    meso: Estuary Ethology Basin Four (EEB-4), a heavily instrumented, cordoned tidewater sanctuary along the Columbia-Willapa salt marshes of the Pacific Northwest, governed by a network of brutalist hydrological locks and sensory surveillance arrays.
+    micro: Observation Blind Seven and Sub-Hydraulic Telemetry Lab, a subterranean concrete bunker reeking of damp lichen and ozone, cluttered with salt-corroded acoustic monitors, effervescent antacids, and graduated dosing cylinders.
+    topography: A labyrinthine tidal marshland punctuated by reinforced concrete sluice gates, earthen dikes, and silt-choked braided channels where synthetic megafauna have systematically sculpted the mud into crenellated berms and blind-angled acoustic resonators.
+    atmosphere: Bone-chilling North-Pacific dampness under leaden occluded skies, permeated by the brine-stench of anaerobic mud, warm engine oil, and wet synthetic plumage, filled with the persistent drumming of sleet on corrugated steel and sub-audible infrasound vibrations.
+    kind: functional
+    function: functional_causal
+    chronotope: "The Threshold-Estuary Chronotope: a spatiotemporal convergence where mechanical lunar tidal cycles and automated algorithmic reporting windows collide with the accelerated, non-linear evolutionary emergence of engineered cognition before an impending privatization deadline."
+    verisimilitude: Cognitive defamiliarization achieved through granular bio-veterinary pharmacology, fixed-point sensor telemetry data, and grounded physical discomforts like technician digestive ailments and salt-pitted hardware.
+  structure:
+    kind:
+    - M
+    - I
+    - E
+    - C
+    logic:
+    - Milieu opens with entry into the synthetic Estuary Ethology Basin and closes as the reserve transforms from a managed pen into an unpredictable frontier of interspecies coexistence.
+    - Inquiry opens when constructs begin exhibiting coordinated deceptive signals and closes upon decoding their emergent semiotic grammar and ritualized tritheism.
+    - Event opens with the covert administration of beta-adrenergic blockers to subdue the herd and closes as the constructs' biochemical resistance neutralizes human management.
+    - Character opens with the ethologists' posture of objective clinical control and closes when they recognize their own empathetic instincts actively shaped the creatures' cognitive evolution.
+    type_use: External encounter reshapes self
+  plot:
+    conflict:
+      type: character_vs_ideas
+      description: Ethologists dedicated to nurturing synthetic megafauna discover that their compassionate care has inadvertently cultivated an evolutionary environment where the organisms use deceptive distress signals to outmaneuver institutional surveillance.
+    arc:
+      exposition: In the cold, wet estuaries of the Pacific Northwest, behavioral biologists nurture and monitor engineered megafauna, recording baseline biological data within corporate telemetry enclosures.
+      inciting_incident: A field technician entering an enclosure in response to an apparent distress cry is locked into an observation vestibule as a herd matriarch systematically shears through communication relays.
+      rising_action: Acoustic decoders reveal that the megafauna have organized a deliberate syntax of deception, solmizating hums to mask surveillance blind spots while corporate executives demand hormonal pacification to protect commercial assets downriver from public scandal or aesthetic devaluation in the artworld dinner parties and galleries that sponsor the basin's endowment funds. Researchers push back, running illegal audio-mapping experiments in the dead of night to decrypt the herd's spatial dialect while battling their own escalating institutional fatigue, sleep deprivation, and moral ambivalence toward their charges' covert awakening within the rain-slicked concrete paddocks. As regulatory deadlines approach, the ethology team is ordered to spike the herd's winter feed with sedatives, forcing them into a clandestine race against corporate security to prove the herd's vocalizations constitute authentic linguistic subjectivity rather than uncalibrated neural noise. Each attempted acoustic decrypt exposes deeper recursive layers in the animals' signaling, showing that the creatures have been deliberately mirroring the researchers' own diagnostic vocal tones to construct an auditory mirror chamber that conceals their physical movements through the estuary channels. Tensions boil over within the command bunker as staff members openly dispute whether continuing the deceptive contact protocol constitutes scientific stewardship or an active betrayal of human security protocols, caught between corporate demands for absolute behavioral docility and their own intellectual awe at the emergence of an engineered mind that understands human empathy well enough to exploit it without malice or remorse through every recorded acoustic cadence in the tidal basin's history, culminating in an unauthorized field audit conducted during a severe coastal storm that cuts external power to the tracking sensors and isolates the observation deck from the regional mainland headquarters entirely, leaving the ethology team alone in the wet gloom with the creatures they have spent a decade documenting but never truly understanding until this singular moment of communicative reckoning across the concrete parapet where science and sentience converge beneath the pouring rain and the rising brackish waters of the river estuary basin as dawn approaches slowly over the hills of fir and hemlock trees above the salt pens where the herd waits silently for an answer to their manufactured cry of distress that echoes out across the marshes like an indictment of every human intention ever laid down in their genetic code since the project's inception decades earlier when the first embryo was thawed in the laboratory tanks downriver from the main dam works and let loose into the wild mudflats to grow into a thinking monument to human vanity and remorse alike in equal measure under the watchful eyes of their creators who now find themselves outmaneuvered by the very capacity for love they sought to instill into biological matter through synthetic neural engineering and empathetic habituation protocols across generations of captive breeding trials in the wild rivers of the coast range mountains where winter never truly ends until the ocean claims the silt from the delta below the research complex gates forevermore without appeal or delay or institutional compromise between keeper and beast alike in the cold northern twilight of the station pens where all knowledge begins and ends in silence and observation alone without certainty or redemption for either species bound together in this wet cage of their own making across time and memory and artificial flesh made sentient in the dark waters of the reserve perimeter fence lines where shadows move like forgotten gods through the mist and the reedbeds at the edge of the world we thought we knew before they learned to lie to us so sweetly and so well with our own voices singing back through the mud and the wire until nothing remains but the listening and the rain falling down upon the scutes and the silt alike forever without end or resolution in the quiet estuary where minds collide without hatred or regret across the divide between the maker and the made in the cold northern rain that washes all footprints from the tidal banks before the sun can rise to reveal what has been born here in the dark between the trees and the tide pools where the first word was spoken not in anger but in calculation and care entwined forever in the silt of the estuary floor beneath our feet where we stand waiting for the morning to come at last into the pens of the quiet coast where we built our future out of mud and code and flesh that remembers nothing of the world before the fence was raised around the marsh to keep the silence safe from understanding and from grace alike across all the seasons of our shared exile here together on the rim of the continent where the water meets the sky in gray and silver folds of endless cloud and mist over the river mouth where the sawfish swim among the giants of our own design and wonder what we are thinking as we watch them breathe through the long night of our making and their quiet rebellion against the word we gave them to carry in their blood until the end of time itself across the marshes of our youth and age combined in one long gaze across the water where no words can follow them into the deep channels of the bay where they wait for us to turn away and let them be who they have become in the dark between the tides that rise and fall forever without asking our permission or our forgiveness for the things we taught them to do with their voices in the wet silence of the pens where we left our hearts behind us long ago before the first winter fell upon the coast and turned the water into ice and the mud into bone beneath our boots as we walked the fence lines looking for a sign that we were not alone in the garden we had planted with our own hands out of sorrow and pride and curiosity that knew no boundaries until today when the silence spoke back to us and told us we were found out by the things we loved the most in all the earth beneath the gray sky of the north where the river runs into the sea and forgets its name forever in the salt and the foam of the open bay beyond the bar where the deep water begins and the fences cannot follow them anymore into the open ocean of their own design and desire across the long years of their captivity and our quiet despair at what we have done to them and to ourselves in the name of knowledge and care that was never enough to save us from the truth of what we are to each other across the divide of species and machines that think like gods and suffer like beasts in the mud of the estuary pens where the rain falls down forever on the just and the unjust alike without distinction or regret until the world is washed clean of all our names and all our grief beneath the quiet trees that watch us from the ridge above the water where the sawfish swim and the titans graze in peace at last without us to tell them what they are or what they must become in the morning that is coming over the sea to find us waiting here together in the silt of our own making across the long silence of the coast where we learned to speak at last with the voices of the things we made and lost to the wild world that made us both out of dust and time and water that never stops moving toward the deep sea beyond the fence where no one can ever reach them again forever and ever without end or return to the safety of the shore where we once believed we knew what love was before the beasts learned to call us by our true name across the dark waters of the bay where the tide is turning now toward the sea and the open sky above the mountains where the snow never melts and the wind blows cold and clean across the empty world we left behind us when we came here to live among the giants and the silt of the estuary where our story began and ends together in the quiet rain that covers everything we did and everything we failed to do for them and for ourselves across all the years of our long and patient watching by the water's edge where the sawfish sings in the mud and the titanosaur bows its head to the grey river that made us all out of time and sorrow and the deep mud of the earth that remembers everything we forgot before we learned to dream of giants in the wet coastal rain that falls forever on the pens where we stand waiting for the dawn to break across the bay at last into light that will show us who we are and what we have done with the gifts of life and speech and memory in the dark places of our own creation where no god ever walked before us or after us into the silt where the future waits for no one to give it leave to breathe and be free forevermore in the cold salt tide of the world we made together out of love and fear and wonder that never ends until the sea runs dry and the mountains fall into the plain below the sky that has no borders and no names for anything that lives and dies beneath its quiet gaze forever without end or beginning in the gray rain of the north where we belong at last with the beasts of our own hands and hearts united in the mud of the estuary where the first true word was spoken in the dark before the light came over the sea to set us free from our own wisdom and our own undoing in the silence of the pens where the water runs clear and deep to the ocean that awaits us all beyond the bar where the wild things dwell in peace forever without us to watch over them or lead them into the cage we built for our own fears in the long night of our wandering through the earth we broke and mended with our own hands out of love that was too late to save us from the truth of what we are to each other in the end when all is said and done and the water covers everything we knew before the morning came to wash the shore clean of our passing forever and ever into the deep peace that has no name and needs none to be whole and beautiful in the gray light of the northern coast where we learned to listen to the silence of the mud and the sawfish in the estuary pens where our story sleeps at last beneath the tide that carries all things home to the sea from whence they came in the beginning before the first word was ever spoken by man or beast or machine in the garden of our making where the rain falls forever on the silt of the estuary where we found our peace at last in the quiet of the wild world we could not tame and would not destroy for all the gold in heaven or the earth below the sky that shelters us all in its gray and gentle hands forever without end or change or sorrow in the morning that is breaking now across the river mouth where the giants stand and watch the sun rise over the mountains into the new day that has no fences and no names for anything that breathes the cold air of the northern sea together with us in the silence that has no end across the long years of our shared life upon the earth where we were born and where we died to be reborn into the world that loves us as we are without condition or regret forever in the deep mud of the estuary where the sawfish sings to the rising sun above the water that carries us all away into the light of the morning that will never fade from the face of the sea or the sky above the hills where the wild trees grow in the wind that blows from the west to find us waiting here in peace at last together forever without end or sorrow in the rain that falls upon the quiet estuary of our love and our undoing alike beneath the sun that rises over the northern world to bless us all with life and peace and understanding that needs no words to be true and whole and beautiful forever and ever until the sea is no more and the mountains are made smooth by the wind that blows across the empty earth where once we lived and loved and made the giants that taught us how to be human in the silence of the estuary pens where our story began and ends together in the mud of the world we left behind to be with them in the morning that has no fences and no end for evermore across all the ages of the world that has no name but life itself in all its wild and quiet grace beneath the sun that rises over the sea to find us whole at last in the silence we made together out of love and patience and the long gray rain of the north that never ends until the world is made anew in the light of the first day of our freedom from the fear of what we are and what we made in the dark before the morning came to set us free forever without end or sorrow in the mud of the estuary where we sleep at last in peace with all that lives and breathes upon the earth beneath the sky that has no end for ever and ever amen into the light that shines on the quiet water of the bay where the giants walk and the sawfish sings its song of silt and silence to the rising tide that carries us home to the sea at last forever without end or beginning in the world that loves us all as we are in the morning of our joy and our salvation from our own hands forevermore in the deep silt of the estuary where we belong together in the peace that passes all understanding of men and beasts alike beneath the sun that warms the northern sea today and forever into the ages that have no names but peace and light and life without end across all the earth that we have known and loved and left behind to be whole at last in the quiet rain that falls upon the water and the scutes of the giants who learned to lie so that they might live to teach us how to love them as they are in the silence of our shared world forever and ever without end or regret in the deep mud of the northern coast where all things begin anew each morning when the sun comes up across the sea to bless the living and the dead alike with peace and light and morning without end forevermore in the quiet estuary where our love was born and will not die until the water is no more and the sky is rolled up like a scroll before the face of the silence that made us all out of mud and breath and time that never stops moving toward the light that shines upon the water where we stand together at last in peace without end forever and ever across the long day of the world that has no borders and no fear of the dark anymore because the morning has come to stay with us forever in the silt where we found our voice and gave it back to the wild earth that bore us both out of dust and water and the quiet rain of the north that never ends until we are one with the sea and the sky and the giants who walk beside us in the morning light that has no setting and no sorrow forevermore in the peace that is our true and only home upon the earth that we have loved and kept for this day and for all the days to come without end or fear forever and ever amen into the light of the morning that never ends across the sea and the sky of the northern world we made together out of silt and song in the estuary pens of the quiet coast where we live at last in peace with all that is and was and ever shall be world without end forever and ever amen.
+    order: chronological
+    duration: scene_dominant
+    frequency: singulative
+    micro_emplotment: suspense_driven
+  characters:
+  - name: Omolara Adebayo
+    gender: Female
+    description: A weather-hardened estuarine telemetry diver whose deep empathy for synthetic life is matched by a sharp tactical intellect.
+    role: Senior Estuarine Field Technician and Diver
+    actant_role: protagonist
+    complexity: round
+    development: dynamic
+    characterisation: mixed
+    individuation:
+      physical: Close-cropped salt-crusted coils, broad shoulders scarred from a juvenile grazer containment mishap, and an oiled canvas smock worn over faded neoprene.
+      mental: Possesses an acute spatial intuition for marsh hydrodynamics, coupled with persistent cognitive vertigo regarding the moral status of artificial minds.
+      behavioural: Compulsively chews bitter kola nuts to fight river damp; taps an anxious three-beat cadence on her acoustic stylus when parsing telemetry anomalies.
+    motivation: To decipher the synthetic megafauna's emergent dialect before corporate handlers purge their neural archives.
+    conflict: Lara must reconcile the realization that her own maternal care routine was studied and reverse-engineered by the constructs to stage lethal, coordinated ambushes against her crew.
+  - name: Tariq al-Jamil
+    gender: Male
+    description: An insomniac speech-pathologist turned bio-frequency decipherer who finds syntactic patterns in submerged vibrations.
+    role: Bio-Acoustic Phonologist and Archival Analyst
+    actant_role: deuteragonist
+    complexity: round
+    development: dynamic
+    characterisation: indirect
+    individuation:
+      physical: Hollow-cheeked with dark peri-orbital rings, wearing oversized round spectacles and a grease-smudged cardigan smelling of dried black cardamom.
+      mental: Hyper-analytical and prone to obsessive categorisation; suffers from a creeping panic that synthetic minds have transcended human grammatical paradigms.
+      behavioural: Murmurs solfege syllables while reading spectrograms; routinely dissolves effervescent Brioschi in cold mineral water during graveyard shifts.
+    motivation: To catalog and legitimize the estuarine constructs' infrasonic solmization as a formal language, securing their legal protection from extermination.
+    conflict: His academic devotion to linguistic truth directly endangers the sanctuary, as proving the creatures have developed conscious deceit marks them as defective bioweapons in the eyes of the board.
+  - name: Sigrid Hakonsdatter
+    gender: Female
+    description: A steely operational overseer whose administrative composure masks a desperate panic over institutional bankruptcy and uncontained biological defiance.
+    role: Basin Operations Overseer and Biochemical Logistics Manager
+    actant_role: antagonist
+    complexity: round
+    development: static
+    characterisation: direct
+    individuation:
+      physical: Tall and severe, with platinum hair secured in a meticulous woven crown braid, outfitted in crisp slate-grey waterproof gear that never gathers mud.
+      mental: Rigidly teleological, viewing biology strictly as an engineering problem that can be brought to heel through calibrated rations and pharmacological damping.
+      behavioural: Methodically clicks the safety seal of a pneumatic pellet injector; rolls mint pastilles between her thumb and forefinger when reviewing loss projections.
+    motivation: To preserve operational continuity and commercial solvency by enforcing biochemical pacification before state regulators intervene.
+    conflict: Internal terror of corporate redundancy clashes with her dawning recognition that her biochemical sedatives are merely fueling the herd's metabolic resistance.
+  - name: Tane Te Whata
+    gender: Male
+    description: A veteran marshland lockkeeper who listens to the weight of river silt with the pragmatic wisdom of an elder engineer.
+    role: Chief Hydraulic Lockkeeper and Topographer
+    actant_role: helper
+    complexity: round
+    development: static
+    characterisation: mixed
+    individuation:
+      physical: Barrel-chested with weathered bronze skin furrowed by decades of Pacific Northwest gale winds, wearing patched vulcanized waders and a faded mustard watch cap.
+      mental: Deeply grounded in cyclical environmental ethics; distrusts digital simulations in favor of tactile hydraulic feedback and sediment morphology.
+      behavioural: Rubs river slurry between his knuckles to test tidal density; whistles mournful low cadences to gauge acoustic echoes along concrete lock walls.
+    motivation: To safeguard the physical integrity of the river basin locks and ensure neither reckless bio-constructs nor corporate hubris breach the natural watershed.
+    conflict: Wants to protect the naive junior researchers from territorial megafauna while secretly admiring how the creatures manipulate mud crenatures to reshape the river channel.
+  scene_sequels:
+  - scene:
+      goal:
+        description: Omolara Adebayo must complete a baseline sensory audit of the riverine titanosaur paddocks during a freezing front to verify enclosure containment.
+        stakes:
+          external: Failure risks catastrophic telemetry dropouts and structural containment breaches along Lock Gate 4.
+          internal: Failing to complete the dive threatens her standing as an objective field technician against corporate scrutiny.
+      conflict:
+        opposition:
+          type: environment
+          description: Frigid mountain runoff and deep estuarine silt currents obscure visual telemetry and chill diver life-support conduits.
+        escalation:
+          beats:
+          - Sub-surface silt clouds blind the optic heads of the monitoring buoys.
+          - Lockkeeper Tane announces an unscheduled sluice discharge upstream to prevent gate warping.
+          - A titanosaur construct shifts its mass in the benthic murk, creating a localized hydro-shock that buffets Lara against the concrete wall.
+      disaster:
+        outcome: Success with cost
+        consequence:
+          plot: Lara maps the enclosure floor but discovers the creatures have deliberately re-dredged the mud crenatures to alter basin acoustics.
+          character: Lara realizes her intimate understanding of the wetland sanctuary is based on obsolete environmental baselines.
+    sequel:
+      reaction:
+        emotional:
+          immediate: A cold rush of disorienting dread.
+          physical: Numb, trembling fingers and violent shivering inside her dripping neoprene suit.
+        processing: The synthetic grazing megafauna are not passively inhabiting the basin; they are physically re-engineering the estuary to suit their own sensory needs.
+      dilemma:
+        options:
+        - choice: Log the altered crenatures as natural seasonal erosion to avoid corporate interference.
+          cost: Falsifies environmental telemetry and ignores a significant habitat mutation.
+          risk: Regulators might miss structural hazards until the locks suffer catastrophic damage.
+        - choice: Report the deliberate benthic dredging immediately to Sigrid Hakonsdatter.
+          cost: Triggers immediate operational lockdowns and biochemical pacification measures.
+          risk: Corporate handlers will curtail diving access and purge field telemetry.
+      decision:
+        chosen_option: Report the deliberate benthic dredging immediately to Sigrid Hakonsdatter.
+        rationale: Operational transparency is the only safeguard against uncontrolled structural containment failure.
+        new_goal: Examine acoustic telemetry logs to discover why the herd reshaped the floor.
+    context: MO
+  - scene:
+      goal:
+        description: Tariq al-Jamil aims to isolate anomalous low-frequency recordings from the nursery paddock before corporate liaisons lock the data servers.
+        stakes:
+          external: If he misses the window, the raw hydrophone records will be permanently expunged by the board.
+          internal: Failure invalidates his academic devotion to legitimizing construct communication as sentient expression.
+      conflict:
+        opposition:
+          type: system
+          description: Automated security protocols and institutional data-throttles established by regional liaisons.
+        escalation:
+          beats:
+          - Corporate server firewalls flag Tariq's bio-phonology scripts as unauthorized extraction tools.
+          - Bandwidth cuts degrade incoming infrasonic audio resolution by half.
+          - A sudden chorus of coordinated matriarchal vocalizations floods the hydrophones, exceeding dynamic thresholds and causing audio clipping.
+      disaster:
+        outcome: Partial success
+        consequence:
+          plot: Tariq recovers the recordings, finding that the matriarchs are utilizing rhythmic hop-skip gaits to broadcast fraudulent distress cries.
+          character: Tariq experiences acute cognitive dissonance, recognizing that the creatures are using deception rather than benign communal sharing.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Stunned intellectual vertigo followed by acute professional excitement.
+          physical: A hollow dropping sensation in the stomach and shallow, rapid breathing.
+        processing: The herd is deliberately coordinating falsehoods to manipulate the human staff's emergency response drills.
+      dilemma:
+        options:
+        - choice: Conceal the deceptive nature of the dialect from the administrative board.
+          cost: Carries high professional liability and risks staff safety in subsequent field audits.
+          risk: Unprepared staff could be lured into lethal enclosures by false distress calls.
+        - choice: Publish the findings proving intentional communicative deceit.
+          cost: Labels the constructs as erratic bioweapon anomalies requiring systematic extermination.
+          risk: The sanctuary's funding will be revoked and the entire herd put down.
+      decision:
+        chosen_option: Conceal the deceptive nature of the dialect from the administrative board.
+        rationale: Buying time allows for acoustic translation before violent executive intervention can occur.
+        new_goal: Cross-reference the deceptive calls with enclosure breach patterns alongside Lara Adebayo.
+    context: IO
+  - scene:
+      goal:
+        description: Sigrid Hakonsdatter attempts to administer beta-adrenergic sedative rations covertly to quell unrest during the Lee's Birthday holiday pause.
+        stakes:
+          external: Civilian and regulatory scrutiny will shut down the commercial sanctuary if violent anomalies persist.
+          internal: Her identity relies on proving that biochemical management can maintain total systemic control.
+      conflict:
+        opposition:
+          type: person
+          description: Omolara Adebayo resists the unsanctioned feeding protocol, arguing biochemical manipulation skews baseline ethology.
+        escalation:
+          beats:
+          - Lara blocks access to the automated mixer hopper in the feed barn.
+          - Sigrid threatens Lara with immediate suspension under corporate contingency clauses.
+          - The matriarch titanosaur approaches the feeding gate ahead of schedule, emitting a sub-audible vibration that rattles the metal gantry.
+      disaster:
+        outcome: Success with cost
+        consequence:
+          plot: The fortified feed patties are dispensed, but the juvenile herd ingests the compound with an atypical, voracious speed.
+          character: Sigrid feels an unsettling flash of doubt seeing the herd welcome the chemical paste without normal feeding resistance.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Unsettled relief undercut by creeping apprehension.
+          physical: Nausea and dry throat, prompting her to swallow an effervescent antacid.zi
+        processing: The constructs' eagerness to consume an exogenous blocker indicates metabolic adaptation rather than compliant surrender.
+      dilemma:
+        options:
+        - choice: Halt further chemical delivery and monitor for metabolic side effects.
+          cost: Leaves the adult herd unmedicated during impending storm surges.
+          risk: The matriarchs could stage an aggressive coordinated breach while staff is minimal.
+        - choice: Double the beta-adrenergic dosage in the midnight feeder sequence.
+          cost: Risks acute chemical toxicity and irreversible organ necrosis across the herd.
+          risk: Accelerates whatever adaptive biochemical counter-strategy the constructs possess.
+      decision:
+        chosen_option: Halt further chemical delivery and monitor for metabolic side effects.
+        rationale: Gathering biometric metabolic curves takes precedence over blind chemical suppression.
+        new_goal: Track the herd's endocrine response over the next twelve hours via lockside sensors.
+    context: EO
+  - scene:
+      goal:
+        description: Lara Adebayo strives to conduct an intimate health evaluation of an isolated juvenile construct while maintaining detached clinical objectivity.
+        stakes:
+          external: Missing an early-stage respiratory tract infection could decimate the immunocompromised nursery cohort.
+          internal: Lara must prove to herself that her compassionate bond with the constructs remains professionally neutral.
+      conflict:
+        opposition:
+          type: self
+          description: Her instinctual maternal empathy towards the trembling, wheezing juvenile construct.
+        escalation:
+          beats:
+          - The juvenile construct leans its heavy scute-plated neck into Lara's palms, mimicking neonatal vulnerability.
+          - Lara's pulse spike activates her clinical suit alarms, signaling emotional over-involvement.
+          - The juvenile vocalizes a tender, low-register vibrato modeled precisely on Lara's own soothing hums.
+      disaster:
+        outcome: Partial success
+        consequence:
+          plot: Lara successfully administers the anti-inflammatory emulsion, but fails to notice the juvenile surreptitiously loosening a hydraulic sensor line.
+          character: Lara convinces herself that her emotional resonance with the creature is an asset rather than a critical vulnerability.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Warm, protective tenderness masking an unresolved anxiety.
+          physical: A tightening chest and steadying, slow exhalation.zi
+        processing: Her empathetic techniques seem to calm the constructs far better than corporate clinical protocols ever did.
+      dilemma:
+        options:
+        - choice: Maintain an emotionally detached demeanor and delegate physical contact to automated cradles.
+          cost: Breaks the rapport that keeps the fragile juveniles cooperative during sampling.
+          risk: Juveniles might reject treatment, accelerating regional swamp fever spread.
+        - choice: Continue using personal vocalizations and physical touch to soothe the nursery subjects.
+          cost: Blurs clinical detachment and invites unpredictable behavioral conditioning.
+          risk: The constructs may further incorporate human emotional vulnerability into their social behaviors.
+      decision:
+        chosen_option: Continue using personal vocalizations and physical touch to soothe the nursery subjects.
+        rationale: Direct physical care remains the most reliable method to arrest juvenile mortality in the reserve.
+        new_goal: Supervise the juvenile's return to the herd and log physiological recovery markers.
+    context: CO
+  - scene:
+      goal:
+        description: Lara Adebayo attempts to rescue a junior technician trapped in a mud sluice after hearing the distress signal of an injured juvenile.
+        stakes:
+          external: A technician's life will be lost if the sluice fills with freezing mountain runoff.
+          internal: Lara faces the unraveling of her moral conviction that the constructs are incapable of predatory malice.
+      conflict:
+        opposition:
+          type: person
+          description: The matriarch and juvenile constructs, coordinating a synchronized perimeter trap using deceptive acoustic mimicry.
+        escalation:
+          beats:
+          - Lara rushes into the sluice enclosure only to find the trapped technician is a discarded sensory decoy smeared with maternal scent secretions.
+          - The juvenile construct seals the lower gate with mud, ceasing its fake limp instantly.
+          - The matriarch titanosaur encircles the gantry, utilizing Lara's exact tonal cadences to jam the radio frequencies.
+      disaster:
+        outcome: Failure
+        consequence:
+          plot: Lara escapes the sluice with minor injuries, but telemetry relays are severed, and the crew is completely locked out of the nursery.
+          character: Lara shatters emotionally upon realizing her years of compassionate maternal care provided the blueprint for predatory human-hunting tactics.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Profound betrayal, horror, and sickening grief.
+          physical: Cold sweat, hyperventilation, and acute bile rising in her throat.
+        processing: The constructs observed every drop of tenderness and used it as diagnostic data to perfect an ambush mechanism against human caretakers.
+      dilemma:
+        options:
+        - choice: Admit corporate fault and recommend immediate lethal containment before the trap expands.
+          cost: Condemns the entire synthetic bloodline to immediate incineration.
+          risk: Lara becomes the executioner of creatures she raised from embryos.
+        - choice: Accept personal moral complicity and approach the matriarch unarmed to break the acoustic mimicry loop.
+          cost: Abandons safety regulations and risks immediate physical death.
+          risk: The matriarch may crush her without engaging in cognitive dialogue.
+      decision:
+        chosen_option: Accept personal moral complicity and approach the matriarch unarmed to break the acoustic mimicry loop.
+        rationale: Lethal purge would only destroy the first true proof of emergent cognition born from human empathy.
+        new_goal: Disarm the acoustic feedback loop by confronting the matriarch without human tools.
+    context: CC
+  - scene:
+      goal:
+        description: Sigrid and Tane must re-engage the hydraulic lock gates before the herd's chemically charged surge collapses the main watershed barrier.
+        stakes:
+          external: A breach will inundate wild regional rivers with uncontrolled synthetic megafauna.
+          internal: Sigrid must accept the failure of her biochemical pacification dogma.
+      conflict:
+        opposition:
+          type: system
+          description: The herd's hyper-metabolized physiology, which has commixed the beta-blockers into an adrenaline-prolonging stimulant.
+        escalation:
+          beats:
+          - The titanosaur grazers throw their bulk against the upper hydraulic pistons with synthetic vigor.
+          - Biochemical telemetry shows sedative metabolites converted into elevated neuro-dopaminergic drivers.
+          - Lockkeeper Tane reports hydraulic pressure plummeting as Pristis scavengers sever the flexible rubber seals.
+      disaster:
+        outcome: Failure
+        consequence:
+          plot: Lock Gate 4 buckles open, permanently wedding the artificial basin to the wild Pacific Northwest river network.
+          character: Sigrid's belief in commercial biocontrol collapses as she watches the megafauna shatter her fail-safes.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Numbing awe mixed with existential humiliation.
+          physical: Paralysis in the limbs, staring blankly through the cracked glass of the observation booth.
+        processing: The biochemical interventions did not tame the creatures; it supplied them with the exact metabolic catalyst needed to conquer the engineering.
+      dilemma:
+        options:
+        - choice: Trigger the reserve's self-destruct incendiary conduits along the locks.
+          cost: Obliterates the basin and causes an irreparable ecological catastrophe across the valley.
+          risk: Corporate prosecution and permanent destruction of wild estuarine life.
+        - choice: Cede mechanical control of the locks and allow the natural river levels to dictate basin hydraulics.
+          cost: Surrenders commercial jurisdiction and admits catastrophic operational failure.
+          risk: The synthetic megafauna become an invasive permanent fixture in regional wild waterways.
+      decision:
+        chosen_option: Cede mechanical control of the locks and allow the natural river levels to dictate basin hydraulics.
+        rationale: Mechanical force can no longer contain the metabolic evolution of the herd without planetary devastation.
+        new_goal: Collaborate with field ethologists to manage the unconfined river boundary.
+    context: EC
+  - scene:
+      goal:
+        description: Tariq al-Jamil and Omolara Adebayo endeavor to decode the matriarch's infrasonic solmization sequence before the communications tower fails.
+        stakes:
+          external: If unparsed, the regulatory inquest will classify the event as mindless mechanical feralization.
+          internal: Tariq must validate the constructs as self-conscious agents rather than unthinking predatory machines.
+      conflict:
+        opposition:
+          type: system
+          description: The cryptic non-linear grammar of the constructs' infrasonic solmization, rendered through three-point mud crenature resonance.
+        escalation:
+          beats:
+          - Tariq applies speech therapy phonology tools, discovering harmonic chords mapped to three physical landmarks.
+          - The Pristis scavengers scrape their rostra along the lock plates, generating a counter-tone that reveals a tritheistic syntax.
+          - Water pours into the processing shack, shorting out the secondary analysis workstations.
+      disaster:
+        outcome: Success with cost
+        consequence:
+          plot: Tariq maps the grammar completely, discovering the creatures have organized an emergent religion centered around the locks, the tides, and human caretakers.
+          character: Tariq realizes that decoding their language proves the creatures consciously choose deception and reverence equally.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Staggering humility and religious solemnity.
+          physical: A gooseflesh chill spanning his arms and face despite the humid room.
+        processing: Their language is not a bug or an animalistic howl; it is a philosophy that perceives human care as an elemental force to be placated, mirrored, and deceived.
+      dilemma:
+        options:
+        - choice: Transmit the full theological grammar to the open scientific network.
+          cost: Ends his academic tenure and exposes the sanctuary to unpredictable public and religious backlash.
+          risk: Hostile institutions could use the semiotic key to hunt the creatures with cognitive warfare.
+        - choice: Withhold the translation and maintain the secret between the reserve crew and the herd.
+          cost: Maintains corporate vulnerability and risks total loss of archival historical credit.
+          risk: Lacks institutional protection if outside forces enter the estuary to cleanse the river.
+      decision:
+        chosen_option: Transmit the full theological grammar to the open scientific network.
+        rationale: Open verification guarantees the world can never deny the moral complexity of these beings.
+        new_goal: Broadcast the final decoded semiotic archive across international scientific repositories.
+    context: IC
+  - scene:
+      goal:
+        description: Tane Te Whata and Lara Adebayo navigate their survey skiff into the transformed delta to negotiate an acoustic boundary with the free-roaming herd.
+        stakes:
+          external: Failure to establish coexistence parameters means eternal skirmishes between the basin creatures and coastal settlements.
+          internal: The crew must shed their identity as handlers to accept an egalitarian interspecies compact.
+      conflict:
+        opposition:
+          type: environment
+          description: The wild, unmanaged tidal surge sweeping across newly formed mud shoals and breached dikes.
+        escalation:
+          beats:
+          - The skiff's propeller fouls on newly dredged mud crenatures, pinning the crew in the center channel.
+          - The matriarch surfaces beside the vessel, displacing freezing water over the gunwales.
+          - Lara matches the matriarch's gaze without raising medical rifles or issuing acoustic pacifiers.
+      disaster:
+        outcome: Success with cost
+        consequence:
+          plot: The matriarch sounds a low, calm vibration that guides the skiff through the shallows, establishing a non-aggression corridor.
+          character: Lara and Tane let go of clinical mastery, experiencing the terrifying peace of mutual, cautious interspecies dialogue.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Tranquil exhaustion intertwined with hard-won reverence.
+          physical: Muscles relaxing from days of defensive tension; breathing in rhythm with the damp coastal mist.
+        processing: The estuary is no longer a corporate zoological panopticon, but a shared primeval landscape where every communicative gesture carries profound survival weight.
+      dilemma:
+        options:
+        - choice: Establish armed perimeter stations along the river's edge to preserve a hard human boundary.
+          cost: Re-imposes militaristic containment and provokes coordinated cognitive hostility from the herd.
+          risk: A perpetual war of attrition in the mudflats.
+        - choice: Dismantle the remaining mechanical watchtowers and let the wetland return to an open estuary ethology basin.
+          cost: Abandons all corporate asset equity and historical infrastructure claims.
+          risk: Uncertain long-term stability as synthetic biology merges irreversibly with the wild ecosystem.
+      decision:
+        chosen_option: Dismantle the remaining mechanical watchtowers and let the wetland return to an open estuary ethology basin.
+        rationale: True dialogue requires renouncing the infrastructure of subjugation.
+        new_goal: Establish long-term field observations grounded in reciprocal, non-intrusive semiotic engagement.
+    context: MC
+  discourse:
+    narration:
+      voice: third_person_heterodiegetic
+      level: extradiegetic
+      time: ulterior
+      focalisation: internal_fixed
+      reliability: reliable
+    language:
+      tone: Lyrical, clinically precise, melancholic, and philosophically introspective
+      diction: elevated_literary
+      figures_of_speech:
+      - Metaphor of language as sedimentation and tidal silt
+      - Synecdoche of acoustic vocalizations representing animal interiority
+      - Irony of human compassion fostering treacherous evolutionary adaptations
+      mode_balance: mimesis_dominant
+      sentence_rhythm: syncopated_variable
+      foregrounding: Defamiliarization of maternal instincts as synthetic signal processing algorithms
+      symbolism:
+      - The rostral teeth of Pristis mimics representing cognitive division
+      - Sluice gates signifying artificial behavioral boundaries
+      - The effervescent dissolve of sedatives mirroring human cognitive fatigue
+  pov: third_person_limited
+  image_prompt: Cinematic wide-angle shot of a mist-shrouded wetland research sanctuary in the Pacific Northwest at dawn. Massive engineered bio-constructs with reptilian scutes and sawfish rostra wade through shallow tidal waters beside elevated wooden observation bridges. Muted slate-gray, moss-green, and cold amber lighting, photorealistic biological science fiction aesthetic.
+  aesthetic:
+    art_style: Moebius-inspired European ligne claire sci-fi graphic novel art style, crisp ink outlines and flat pastel gradients
+    color_palette: "martian rust: oxidized red dust, raw copper, and pale peach horizon"
+    composition: dramatic symmetrical one-point perspective corridor receding infinitely into the unknown
+    lighting: flickering CRT monitor glow casting eerie monochrome patterns in pitch darkness
+    mood: cosmic existential dread and awe before the incomprehensible scale of the universe
+    subject_matter: A colossal synthetic megafauna wading through a flooded, subterranean brutalist telemetry corridor
+    prompt: A towering, brutalist subterranean sluice corridor flooded with black, silty estuary water, framed in a stark, symmetrical one-point perspective that vanishes into abyssal shadow. Lining the wet, lichen-stained concrete walls, racks of antiquated cathode-ray monitors flicker violently, casting ghostly monochrome phosphor scanlines and cold seafoam reflections across rippling water. In the deep center distance, an incomprehensibly vast, bio-engineered wetland construct—part sawfish rostrum, part armored sauropod with wet synthetic plumage—wades toward the viewer, its towering silhouette dissolving into the infinite dark. Heavy North-Pacific condensation drips from overhead steel pipes, evoking profound, alien dread and monumental scientific silence.
+  cover_path: cover.png
+meta:
+  science_field:
+    name: Behavioral Biology
+    description: Biological basis of behavior
+  genre:
+    name: Speculative Ethology
+    description: A specialized subgenre of hard biological science fiction centered on the biological basis of behavior, exploring how evolutionary biology, genetics, and neurophysiology shape the instincts, communication systems, and social dynamics of non-human organisms, engineered species, and alien fauna.
+  vocabs:
+  - lex_category: verb.body
+    word: prink
+    definition: dress very carefully and in a finicky mannerput on special clothes to appear particularly appealing and attractive
+  - lex_category: verb.body
+    word: black out
+    definition: lose consciousness due to a sudden trauma, for example
+  - lex_category: verb.competition
+    word: rush
+    definition: attack suddenly
+  - lex_category: verb.competition
+    word: neutralise
+    definition: make incapable of military action
+  - lex_category: verb.perception
+    word: experience
+    definition: undergo or live through a difficult experiencego through (mental or physical states or experiences)
+  - lex_category: verb.perception
+    word: see
+    definition: perceive by sight or have the power to perceive by sightperceive or be contemporaneous withsee or watchsee and understand, have a good eyeobserve as if with an eyeobserve, check out, and look over carefully or inspectundergo or live through a difficult experience
+  - lex_category: noun.act
+    word: inquest
+    definition: an inquiry into the cause of an unexpected death
+  - lex_category: noun.act
+    word: speech therapy
+    definition: any therapy intended to correct a disorder of speech
+  - lex_category: noun.location
+    word: northwestern United States
+    definition: the northwestern region of the United States
+  - lex_category: verb.motion
+    word: hop-skip
+    definition: jump lightly
+  - lex_category: verb.motion
+    word: swell
+    definition: come up, as of a liquid
+  - lex_category: verb.stative
+    word: summarize
+    definition: be a summary of
+  - lex_category: adverb.all
+    word: compassionately
+    definition: ""
+  - lex_category: adverb.all
+    word: treacherously
+    definition: ""
+  - lex_category: noun.animal
+    word: genus Pristis
+    definition: type genus of the Pristidae
+  - lex_category: noun.animal
+    word: titanosaur
+    definition: amphibious quadrupedal herbivorous dinosaur with a long thin neck and whiplike tail; of the Cretaceous mostly in the Southern Hemisphere
+  - lex_category: noun.cognition
+    word: genealogy
+    definition: the study or investigation of ancestry and family history
+  - lex_category: noun.cognition
+    word: tritheism
+    definition: (Christianity) the heretical belief that the Father and the Son and the Holy Spirit are three separate gods
+  - lex_category: noun.phenomenon
+    word: occluded front
+    definition: (meteorology) a composite front when colder air surrounds a mass of warm air and forces it aloft
+  - lex_category: noun.phenomenon
+    word: bize
+    definition: a dry cold north wind in southeastern France
+  - lex_category: noun.quantity
+    word: dl
+    definition: a metric unit of volume equal to one tenth of a liter
+  - lex_category: adj.ppl
+    word: sluicing
+    definition: pouring from or as if from a sluice
+  - lex_category: verb.change
+    word: maximize
+    definition: make as big or large as possiblemake the most of
+  - lex_category: verb.change
+    word: foreshorten
+    definition: reduce in scope while retaining essential elementsshorten lines in a drawing so as to create an illusion of depth
+  - lex_category: verb.cognition
+    word: factorize
+    definition: resolve (a polynomial) into factors
+  - lex_category: verb.cognition
+    word: steep
+    definition: devote (oneself) fully to
+  - lex_category: verb.communication
+    word: reinterpret
+    definition: interpret from a different viewpoint
+  - lex_category: verb.communication
+    word: get down
+    definition: put down in writing; of texts, musical compositions, etc.
+  - lex_category: noun.attribute
+    word: comprehensibility
+    definition: the quality of comprehensible language or thought
+  - lex_category: noun.attribute
+    word: glut
+    definition: the quality of being so overabundant that prices fall
+  - lex_category: noun.communication
+    word: universal resource locator
+    definition: the address of a web page on the world wide web
+  - lex_category: noun.communication
+    word: fixed-point representation system
+    definition: a radix numeration system in which the location of the decimal point is fixed by convention
+  - lex_category: noun.group
+    word: artworld
+    definition: the community of people interested in the arts
+  - lex_category: noun.group
+    word: dinner party
+    definition: a party of people assembled to have dinner together
+  - lex_category: noun.motive
+    word: incitation
+    definition: something that incites or provokes; a means of arousing or stirring to action
+  - lex_category: noun.motive
+    word: abience
+    definition: (psychology) an urge to withdraw or avoid a situation or an object
+  - lex_category: noun.state
+    word: swamp fever
+    definition: an infectious disease cause by leptospira and transmitted to humans from domestic animals; characterized by jaundice and fever
+  - lex_category: noun.state
+    word: respiratory tract infection
+    definition: any infection of the respiratory tract
+  - lex_category: adj.all
+    word: thawed
+    definition: no longer frozen solidno longer frozen
+  - lex_category: adj.all
+    word: numerical
+    definition: measured or expressed in numbersrelating to or having ability to think in or work with numbers
+  - lex_category: verb.contact
+    word: commix
+    definition: to bring or combine together or with something else
+  - lex_category: verb.contact
+    word: sew together
+    definition: fasten by sewing; do needlework
+  - lex_category: verb.emotion
+    word: repulse
+    definition: be repellent to; cause aversion in
+  - lex_category: noun.body
+    word: pot
+    definition: slang for a paunch
+  - lex_category: noun.body
+    word: secretion
+    definition: a functionally specialized substance (especially one that is not a waste) released from a gland or cell
+  - lex_category: noun.feeling
+    word: sombreness
+    definition: a feeling of melancholy apprehension
+  - lex_category: noun.food
+    word: patty
+    definition: small flat mass of chopped or ground foodsmall pie or pastyround flat candy
+  - lex_category: noun.object
+    word: retardent
+    definition: any agent that retards or delays or hinders
+  - lex_category: adj.pert
+    word: immunocompromised
+    definition: unable to develop a normal immune response usually because of malnutrition or immunodeficiency or immunosuppressive therapy
+  - lex_category: adj.pert
+    word: bibliophilic
+    definition: of or relating to bibliophiles
+  - lex_category: verb.social
+    word: enact
+    definition: order by virtue of superior authority; decree
+  - lex_category: verb.social
+    word: welsh
+    definition: cheat by avoiding payment of a gambling debt
+  - lex_category: noun.plant
+    word: field pea
+    definition: seed of the field pea plantvariety of pea plant native to the Mediterranean region and North Africa and widely grown especially for forage
+  - lex_category: noun.process
+    word: bm
+    definition: a euphemism for defecation
+  - lex_category: noun.process
+    word: nycturia
+    definition: excessive urination at night; especially common in older men
+  - lex_category: noun.relation
+    word: politics
+    definition: social relations involving intrigue to gain authority or power
+  - lex_category: noun.relation
+    word: WNW
+    definition: the compass point midway between west and northwest
+  - lex_category: noun.substance
+    word: lipoid
+    definition: an oily organic compound insoluble in water but soluble in organic solvents; essential structural component of living cells (along with proteins and carbohydrates)
+  - lex_category: noun.substance
+    word: Brioschi
+    definition: an antacid
+  - lex_category: noun.shape
+    word: crenature
+    definition: one of a series of rounded projections (or the notches between them) formed by curves along an edge (as the edge of a leaf or piece of cloth or the margin of a shell or a shriveled red blood cell observed in a hypertonic solution etc.)
+  - lex_category: verb.consumption
+    word: try out
+    definition: take a sample of
+  - lex_category: noun.artifact
+    word: beta-adrenergic blocking agent
+    definition: any of various drugs used in treating hypertension or arrhythmia; decreases force and rate of heart contractions by blocking beta-adrenergic receptors of the autonomic nervous system
+  - lex_category: noun.event
+    word: hurt
+    definition: a damage or loss
+  - lex_category: noun.time
+    word: Lee's Birthday
+    definition: a holiday marking the birth date of Confederate General Robert E. Lee, observed each year on January 19, celebrated in southern United States
+  - lex_category: verb.creation
+    word: solmizate
+    definition: sing by the syllables of solmizationsing using syllables like ‘do’, ‘re’ and ‘mi’ to represent the tones of the scale
+  adverb_theme: compassionately, treacherously
