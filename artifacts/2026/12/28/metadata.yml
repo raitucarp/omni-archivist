@@ -1,0 +1,627 @@
+story:
+  title: Seven Measures of Solar Latten
+  subtitle: Dispatches from the Photospheric Skim
+  blurb: "Above the blinding white mantle of Kappa Ceti, the Latten Ring hums like a tuning fork struck by God. Suspended within the stellar corona, the megastructure's siphon flumes skim tons of ionized helium from the turbulent atmosphere, answering to an ecclesiastical charter that views solar nucleosynthesis as sacred property. Here, where workers tether themselves to bulkheads with auto-blocking belays and the stench of scorched polyvinyl acetate never leaves the air scrubbers, life is measured by the steady, unyielding thrum of the magnetic harvest.\n\nYet the star has begun to shudder out of cadence. Deep within the convective mantle, uncataloged acoustic resonance modes send shockwaves tearing through the hydraulic transmission arrays. While the governing episcopate dismisses the shuddering bulkheads as petty maintenance deficits and demands the dredging continue unabated, spectral telemetry reveals an unmistakable state change: the star is shedding its magnetic sheath, pushing back against the harvest with the unthinking violence of pure ballistics.\n\nTrapped between ancient decrees of ownership and the raw physics of celestial fluid dynamics, the engineers must reckon with the limits of human dominion. A breathtaking work of hard stellar engineering, this story examines what happens when humanity claims divine inheritance over the cosmos, only to be shaken awake by the involuntary rhythms of a living sun."
+  logline: To decipher an anomalous acoustic harmonic within a star-lifting megastructure, an insular guild of solar engineers defies the bureaucratic dogmas of their theological trust, only to discover that the dredged star is undergoing an uncontainable thermodynamic awakening.
+  synopsis: "Across the blistering corona of subgiant star Kappa Ceti, the orbital star-lifting megastructure known as the Latten Ring conducts perpetual magnetic plasma dredging, governed by an ecclesiastical engineering cartel known as the Episcopate of Solar Harvest. By rights, the billions of tons of dredged helium-3 and heavier astrophysical ephemera belong to terrestrial sovereign trusts; yet, as convective anomalies begin to dynamize the star's convective envelope, the infrastructure begins involuntarily vibrating at unprecedented micro-acoustic frequencies. Deep within the habitat sectors—from the Chiloe hydroponic arches cultivating dwarf oaten crops to the cold ballast decks of Wrangell-St. Elias National Park Reserve and the pressurized reservoirs of Lake St. Clair—laborers and maintenance guilds endure severe physiological penalties. Workers suffer high-flux occupational maladies resembling hepatoma and pseudosmallpox, their daily routines dictated by heavy umbilical lines, an auto-blocking belay device clipped to every bulkhead, and the constant smell of warm polyvinyl acetate sealant and air purifiers struggling to deodorise recirculated vapor.\n\nWhen a thermal surge produces a sudden state change in the core magnetic siphon, plasma ballistics and Lorentz repulsive force push the collector booms beyond safe tolerances. The solar guild attempts to prosecute the incident as maintenance nonpayment and technical inefficacy, treating the convective shift as mundane tittle-tattle among the bestubbled crews who plough on through long shifts in zero-g weightlessness. Laborers loiter beneath the whistling steam pipes and dropforge assemblies, listening to the creaking structure and tittering over bureaucratic circulars that threaten to ticket any void-walker who dares jaywalk across open structural trusses. Meanwhile, stellar cartographers resolve spectral shifts indicating that the star's interior nucleosynthesis is initiating a premature convective dredge-up—a violent germination of heavy elements that will permanently square the accounting books vis-a-vis long-term energy allocations. The governing hierarchy prefers to squander institutional capital on symbolic rites—invoking the doctrine of the Christ Within and treating the stellar plasma stream as a consecrated Eucharist—rather than acknowledge that the star is slipping its artificial harness.\n\nAs the stellar envelope expands, magnetic reconnection events rain buckets of polarized coronal mass against the shields, threatening to singe the main hydraulic transmission system and foundering the automated stabilization arrays. The crisis exposes the semantic hyponymy of stellar ownership: while administrators think of the star as manageable stuff to be mined on a future date, the star's fluid mechanics operate beyond legal contract. In a grave assembly within the pectoral observation deck, engineers and liturgists are forced to check out lingering telemetry anomalies and double their dampening fields. They realize the star is not undergoing collapse, but rather an unyielding, organic stellar pulsation. In response, the megastructure must release its rigid magnetic moorings, abandoning its dogmatic claim of absolute domain to voluntarily drift in harmony with the star's involuntary, resonant breath."
+  theme:
+    central_premise: Civilizations cannot claim moral or legal entitlement over celestial bodies whose fundamental physical existence is governed by involuntary thermodynamic necessity.
+    speculative_inquiry: How do theological dogma and economic property laws distort the operational realities of stellar-scale engineering?
+    motifs:
+    - Sacramental transubstantiation of solar plasma
+    - Acoustic ringing and mechanical fatigue in zero-g
+    - Latten alloy scaffolding against coronal glare
+    ideology: critical
+    morality: The ethical dilemma between exploiting an astronomical body for societal energy demands versus respecting the natural evolution and equilibrium of astrophysical systems.
+  setting:
+    macro: "The blistering inner corona of subgiant star Kappa Ceti, girdled by the Latten Ring: a brass-hued, twelve-thousand-kilometer star-lifting toroidal megastructure suspended in the stellar magnetic sheath, siphoning heavy isotopes and helium-3 via megatesla Lorentz induction conduits for terrestrial sovereign trusts."
+    meso: Habitat Arc Seven and the Siphon Extraction Spoke, an industrial-monastic precinct bridging the vacuum dropforge gantries, cold ballast hulls of the Wrangell-St. Elias reserve, and pressurized agrarian modules of the Chiloe hydroponic arches.
+    micro: The Pectoral Observation Deck and primary Hydraulic Transmission Gallery, defined by grease-slicked catwalks, rattling steam manifolds, auto-blocking belay stanchions welded to structural bulkheads, and gold-tinted bismuth-shielded vision ports looking directly onto violent coronal prominence loops.
+    topography: A nested modular arrangement of pressurized circular ribs and unpressurized open-truss service ways; radial spokes span hundreds of kilometers through zero-gravity vacuum, intersecting deep-deck hydraulic arteries, cantilevered dropforges, and sheer industrial drops bounded strictly by magnetic safety tethers.
+    atmosphere: Claustrophobic and feverish; constant sensory abrasion from the smell of warm polyvinyl acetate sealant and scorched ozone; mechanical air scrubbers wheezing under recirculated human vapor; rhythmic, low-frequency magnetostrictive groaning through the deck plates beneath blinding, gold-amber filtered solar glare.
+    kind: functional
+    function: functional_causal
+    chronotope: "Photospheric Chronotope: an unyielding collision of deep astrophysical time (macro-convective stellar churn and nucleosynthetic cycles) with dogmatic industrial time (liturgical shift bells, fiscal ledger deadlines, and bureaucratic violation ticketing)."
+    verisimilitude: Hard-vacuum occupational realism combining precise magnetohydrodynamic engineering (Lorentz repulsive loads, plasma ballistics, shear limits) with clerical institutional decay and tangible physiological decay, such as high-flux radiation hepatoma and pseudosmallpox.
+  structure:
+    kind:
+    - M
+    - I
+    - E
+    - C
+    logic:
+    - "World: The industrial-theocratic enclave of the Latten Ring dredging plasma within Kappa Ceti's searing corona establishes the claustrophobic milieu."
+    - "Mystery: Puzzling micro-acoustic vibrations and spectral shifts prompt an urgent inquiry into whether the stellar core is failing or metamorphosing."
+    - "Turning Point: A catastrophic thermal surge and violent magnetic reconnection rupture collector tolerances, igniting an immediate survival crisis."
+    - "Identity Change: Liturgists and engineers discard their dogmatic hubris of stellar ownership, fundamentally redefining their purpose to drift in resonance with the star."
+    type_use: External encounter reshapes self
+  plot:
+    conflict:
+      type: character_vs_ideas
+    arc:
+      exposition: The Episcopate of Solar Harvest maintains mechanical dominion over Kappa Ceti via the Latten Ring, relying on rigid labor systems and theological jurisprudence to extract stellar matter.
+      inciting_incident: Unprecedented convective harmonics and acoustic resonance within the subgiant star involuntarily rattle the megastructure's hydraulic transmission networks.
+      rising_action: Engineering crews identify premature heavy-element dredge-up, while administrative tribunals attempt to prosecute reports as maintenance negligence and bureaucratic nonpayment, ignoring structural strain warnings across habitat modules like Chiloe and Lake St. Clair reserves.
+    order: chronological
+    duration: balanced_ellipsis
+    frequency: singulative
+    micro_emplotment: suspense_driven
+  characters:
+  - name: Basuki Wiraatmadja
+    gender: Male
+    description: A veteran Javanese plasma rigger and siphon tuner whose body bears the physiological toll of long-term coronal exposure, carrying himself with deliberate, quiet resolve.
+    role: Master Siphon-Tuner of the Latten Ring's Core Flange
+    actant_role: protagonist
+    complexity: round
+    development: dynamic
+    characterisation: mixed
+    individuation:
+      physical: Stooped frame marked by zero-g calcium loss, skin showing vitiligo-like UV desquamation along the collarbone, and hands stained indelible gray from polyvinyl acetate sealant.
+      mental: Conceives of the star not as an industrial reservoir but as a resonant instrument; possesses acute auditory sensitivity that perceives micro-acoustic shifts as physical pressure.
+      behavioural: Strikes an uncalibrated brass tuning fork against structural stanchions before void-walks, timing magnetic siphon cycles to traditional macapat verses hummed under his breath.
+    motivation: To decode the resonant frequency rattling the star-lifting booms before catastrophic Lorentz shear rips the habitat rings apart.
+    conflict: Torn between his contractual fidelity to the Episcopate's harvest schedules and his terrifying physical certainty that the star cannot be subdued by force.
+  - name: Tenzin Dolma Tsarang
+    gender: Female
+    description: An uncompromising canonist-auditor of the Episcopate of Solar Harvest, cloaked in ecclesiastical authority and calculating fiscal dogmatism.
+    role: Arch-Canonist and High Auditor of the Photospheric Concession
+    actant_role: antagonist
+    complexity: round
+    development: static
+    characterisation: indirect
+    individuation:
+      physical: Severe shaven head surmounted by an articulated gold-leaf heatsink diadem, wearing a stiffened liturgical cope made of pressurized insulation fabric over a spotless void-tunic.
+      mental: Radicalized by scholastic dogmatism; perceives hydrodynamic instability not as physics but as moral slackness within the maintenance rosters.
+      behavioural: Rolls heavy gilt tally-counters continuously through her knuckles, using cold prolonged silences in tribunal hearings to coerce confessions of negligence from junior engineers.
+    motivation: To enforce harvesting quotas and preserve the theological doctrine of celestial passivity against mounting engineering alarm.
+    conflict: Her mounting dread of structural ruin violently clashes with her institutional mandate to punish any admission of stellar agency as fiscal heresy.
+  - name: Xochitl Ahuatl-Reyes
+    gender: Female
+    description: An irreverent hydrodynamicist and acoustic cartographer whose hyper-specialized sensors reveal the star's inner convective reawakening.
+    role: Senior Helioseismologist and Siphon Cartographer
+    actant_role: deuteragonist
+    complexity: round
+    development: dynamic
+    characterisation: mixed
+    individuation:
+      physical: Angular, elongated limbs typical of third-generation orbital born, close-cropped violet-black hair, and forearm skin speckled with the high-flux occupational rash known as pseudosmallpox.
+      mental: Possesses a synthetic, pattern-seeking intellect that bridges mathematical helioseismology with speculative biological morphology; deeply claustrophobic despite working in deep space.
+      behavioural: Chews dried bitter squash rinds to counter microgravity nausea while obsessively sketching acoustic interference nodes directly onto condensation-filmed viewport quartz.
+    motivation: To map the deep-layer nucleosynthetic dredge-up of Kappa Ceti and prove the acoustic harmonic is an organic stellar respiration.
+    conflict: Faces institutional silencing and revoked life-support rations for producing telemetry that discredits the cartel's mining models.
+  - name: Onyekachi Nnadi
+    gender: Male
+    description: A seasoned deck elder and structural boilermaker who commands the loyalty of the megastructure's roughneck void-crews.
+    role: Habitat Deck Master of the Chiloe Hydroponic Arches
+    actant_role: foil
+    complexity: flat
+    development: static
+    characterisation: direct
+    individuation:
+      physical: Broad-shouldered and thick-torsoed with a grizzled beard, wearing lead-lined denim work smocks fitted with a battered auto-blocking belay harness strapped across his chest.
+      mental: Practical, survival-oriented, and radically skeptical of any ideology that cannot be tightened with a torque spanner or tested against atmospheric drop.
+      behavioural: Routinely tests structural rivets with a bronze-headed inspection hammer, spitting medicated clove resin into scrubbers whenever managerial missives arrive.
+    motivation: To safeguard the lives of the lower-deck laborers and agricultural workers against lethal magnetic blowout and decompression.
+    conflict: Caught between contempt for the liturgists' theological neglect and suspicion of the engineers' theoretical experiments that could breach the hull.
+  scene_sequels:
+  - scene:
+      goal:
+        description: Basuki seeks to inspect the core flange dampers on the star-lifting boom before the next plasma dredging sweep initiates.
+        stakes:
+          external: Failure means missing structural stress fractures, risking catastrophic decompression across the lower habitat arches.
+          internal: Failing to verify the dampers leaves Basuki feeling complicit in the Episcopate's callous disregard for crew safety.
+      conflict:
+        opposition:
+          type: environment
+          description: Blistering coronal radiation, toxic polyvinyl acetate vapors, and severe zero-g mechanical shear resisting access to the flange.
+        escalation:
+          beats:
+          - Radiation monitors chirp warning alarms as ambient coronal flux spikes beyond expected shift baselines.
+          - A loose high-pressure hydraulic transmission line thrashes across the catwalk, severing an automated sensor umbilical.
+          - The magnetic locking clamps violently seize, pinning Basuki against the bulkhead under escalating Lorentz vibration.
+      disaster:
+        outcome: Partial success
+        consequence:
+          plot: Basuki secures the mechanical damper clamps, but discovers the entire flange assembly is warping under an uncatalogued micro-acoustic vibration.
+          character: Basuki realizes the engineering manual cannot account for the stress, shattering his confidence in the cartel's technical infallibility.
+    sequel:
+      reaction:
+        emotional:
+          immediate: A wave of cold panic replaces his professional detachment.
+          physical: Nausea surges through his throat alongside a rapid, pounding pulse behind his temples.
+        processing: He recognizes that the hum shaking the flange is not friction from worn bearings, but an external acoustic pressure emanating from the star itself.
+      dilemma:
+        options:
+        - choice: Report the anomalous vibration immediately to the Arch-Canonist audit board.
+          cost: Inviting punitive heresy audits and risking immediate reassignment to radiation-scrubbing gangs.
+          risk: The Episcopate will suppress the data and force the siphon to operate at maximum extraction.
+        - choice: Falsify the inspection log as compliant while covertly seeking Cartographer Ahuatl-Reyes to cross-reference data.
+          cost: Violating his master technician oath and risking solitary confinement for contract fraud.
+          risk: A catastrophic rupture could occur before an informal diagnostic can even be calculated.
+      decision:
+        chosen_option: Falsify the log as nominal and smuggle the telemetry trace to Xochitl Ahuatl-Reyes.
+        rationale: Institutional channels will bury the anomaly under dogma, making clandestine scientific analysis the only chance to prevent total structural failure.
+        new_goal: Establish contact with Xochitl in Cartography to decode the origin of the flange acoustic signature.
+    context: MO
+  - scene:
+      goal:
+        description: Xochitl attempts to cross-reference Basuki's acoustic telemetry against deep-core helioseismological models in the cartel observatory.
+        stakes:
+          external: Missing the acoustic origin risks ignoring a nucleosynthetic flash that could vaporize the station.
+          internal: Giving in to fear would mean abandoning her scientific conscience to the church's sanitized dogmas.
+      conflict:
+        opposition:
+          type: system
+          description: The cartel's automated censorship filters and doctrinal computational barriers preventing deep-core inquiries.
+        escalation:
+          beats:
+          - System security flags her query for illicit spectral band analysis and revokes her secondary processing cores.
+          - Automated warning chimes ring throughout the observatory, initiating a five-minute lockout protocol.
+          - Telemetry displays begin purging historical convective archives right before her eyes.
+      disaster:
+        outcome: Success with cost
+        consequence:
+          plot: Xochitl completes the data extraction, proving the acoustic harmonic matches a convective dredge-up rather than mechanical feedback, but trips an audit alert directly to the High Auditor.
+          character: Xochitl is consumed by the terrifying clarity that their entire harvest paradigm is an illusion doomed to destruction.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Paralyzing dread accompanied by intellectual awe at the scale of the stellar phenomenon.
+          physical: Her breath hitches and her fingers tremble violently against the haptic terminal console.
+        processing: She reconciles the data with stellar physics, concluding that Kappa Ceti is not an inert fuel tank but an active thermodynamic entity undergoing violent reorganization.
+      dilemma:
+        options:
+        - choice: Purge the harvested telemetry and confess her procedural transgression to Auditor Tsarang to beg for clemency.
+          cost: Surrendering the only empirical evidence of impending coronal instability.
+          risk: Guaranteed total loss of life when the dredge-up breaches the collector arrays without warning.
+        - choice: Take the illicit data directly to the habitat decks to enlist Deck Master Nnadi's workers in an emergency fortification.
+          cost: Branding herself an open apostate and saboteur marked for summary execution.
+          risk: Triggering mass panic among the lower decks before any defensive countermeasure can be engineered.
+      decision:
+        chosen_option: Take the illicit data to Deck Master Nnadi in the Chiloe Hydroponic Arches.
+        rationale: The liturgical authorities are blind to the danger, leaving the laborers whose lives are on the line as the only pragmatic force capable of acting.
+        new_goal: Form an alliance with Nnadi and Basuki to prepare the habitat rings for violent plasma surges.
+    context: IO
+  - scene:
+      goal:
+        description: Nnadi, Basuki, and Xochitl endeavor to recalibrate the Chiloe ballast bulkheads to absorb an incoming Lorentz wave.
+        stakes:
+          external: A failure in containment will flash-fry the hydroponic biome and vent life support for six thousand agricultural laborers.
+          internal: Nnadi risks betraying his moral imperative to protect the workers if he trusts untested academic calculations.
+      conflict:
+        opposition:
+          type: environment
+          description: A sudden magnetic reconnection event hurling a monstrous coronal mass ejection directly into the siphon boom.
+        escalation:
+          beats:
+          - The magnetic field lines violently collapse, turning the structural superstructure into an induction oven.
+          - Overheated polyvinyl acetate seals rupture across Arch Three, filling the service corridors with blinding chemical smoke.
+          - Lorentz repulsive forces sheer the primary stabilizing gimbals, tilting the entire hydroponic module thirty degrees off-axis.
+      disaster:
+        outcome: Failure
+        consequence:
+          plot: The collector booms fail to absorb the strike, and runaway plasma backfeeds directly into the main hydraulic transmission grid.
+          character: Nnadi confronts the brutal reality that their manual defenses are utterly dwarfed by the stellar upheaval.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Suffocating despair and furious anger at the cartel's criminal neglect.
+          physical: A burning sensation in his lungs from smoke inhalation and trembling knees fighting the wild inertial torque.
+        processing: He realizes that structural reinforcement is meaningless; you cannot brace against an ocean of plasma, you can only yield or be obliterated.
+      dilemma:
+        options:
+        - choice: Seal off the lower engineering sectors and vent the plasma conduits into empty habitat rings.
+          cost: Destroying decades of irreplaceable food stores and historic arboretum reserves.
+          risk: Vented plasma might breach the primary fuel cells, triggering an immediate catastrophic chain reaction.
+        - choice: Override the manual shunt valves and confront the Arch-Canonist to force an emergency release of the siphon's magnetic moorings.
+          cost: Challenging the sacred covenant of continuous harvest in direct defiance of doctrinal law.
+          risk: Being gunned down by corporate pontifical guards before ever reaching the command sanctum.
+      decision:
+        chosen_option: Force an entry into the command sanctum to compel Arch-Canonist Tsarang to cut the magnetic moorings.
+        rationale: Without an immediate release of the rigid harvest tethers, the entire megastructure will be dragged down into the convective envelope.
+        new_goal: Storm the pectoral observation deck and confront Arch-Canonist Tsarang to force a full harvest abort.
+    context: EO
+  - scene:
+      goal:
+        description: Tenzin Dolma Tsarang strives to restore liturgical order and enforce harvest quotas from the pectoral observation deck during the emergency.
+        stakes:
+          external: Abandoning harvest quotas forfeits the cartel's sovereign charter, triggering bankruptcy for the terrestrial trusts.
+          internal: Admitting that the star possesses agency would shatter Tenzin's lifelong theological faith in celestial subordination.
+      conflict:
+        opposition:
+          type: person
+          description: Basuki and Nnadi breaking into the observation deck to demand the total release of the star-lifting tethers.
+        escalation:
+          beats:
+          - Tenzin brandishes the charter edicts and commands her security escorts to arrest the engineers for fiscal blasphemy.
+          - Basuki displays the raw seismic telemetry showing the siphon booms buckling under forty million tons of torsional load.
+          - The deck's reinforced quartz windows spiderweb as a massive sonic shockwave translates through the hull skin.
+      disaster:
+        outcome: Partial success
+        consequence:
+          plot: Tenzin arrests the physical confrontation by staying her guards, but the telemetry reveals that the siphon boom will snap within minutes.
+          character: Tenzin's dogmatic worldview crumbles under the visual evidence of the star's untamable, violent majesty.
+    sequel:
+      reaction:
+        emotional:
+          immediate: A profound spiritual dislocation and existential vertigo.
+          physical: Numbness spreading from her extremities while her throat constricts with bitter bile.
+        processing: She understands that the doctrine of Celestial Passivity was an arrogant fabrication designed to legitimize extractive greed against a living cosmic furnace.
+      dilemma:
+        options:
+        - choice: Maintain dogmatic orthodoxy, order the engineers executed, and sink with the station as a martyr to corporate canon.
+          cost: Her life, the station, and the lives of tens of thousands of dependent workers.
+          risk: Preserving doctrinal purity at the cost of total annihilation.
+        - choice: Renounce the sacred harvest doctrine, surrender her institutional authority, and authorize the engineers to release the magnetic moorings.
+          cost: Permanent disgrace, excommunication, and charges of high treason by the terrestrial episcopate.
+          risk: The release sequence could destabilize the station's orbital trajectory, tumbling them into the void.
+      decision:
+        chosen_option: Renounce doctrinal dogma and authorize the emergency detachment of the magnetic moorings.
+        rationale: Human life and absolute physical truth supersede institutional authority and manufactured religious mandates.
+        new_goal: Authorize and execute the secular dismantling of the harvest tether before the boom fractures.
+    context: CO
+  - scene:
+      goal:
+        description: Tenzin works alongside Basuki at the master control console to sever the cartel's sacred harvest tether.
+        stakes:
+          external: A partial detachment will twist the station into structural debris under asymmetric Lorentz drag.
+          internal: Tenzin must publicly override her own lifelong theological decrees over the broadcast network.
+      conflict:
+        opposition:
+          type: self
+          description: Tenzin's internalized dread of divine retribution and conditioned institutional obedience fighting her hand on the override keys.
+        escalation:
+          beats:
+          - The master console demands three high-auditor liturgical cryptographic ciphers to confirm disconnection.
+          - Tenzin inputs the first two ciphers, but the console locks on the final step, demanding theological justification for cessation.
+          - A catastrophic magnetic recoil rattles the deck, showering the console in electrical arcs that scorch Tenzin's hands.
+      disaster:
+        outcome: Success with cost
+        consequence:
+          plot: Tenzin forces the administrative bypass, completely shattering the theological encryption and initiating tether release, but permanently blinding the cartel's command nexus.
+          character: Tenzin fully discards her canonical identity, reborn as a lucid witness to natural cosmic truth.
+    sequel:
+      reaction:
+        emotional:
+          immediate: An overwhelming sense of liberation mingled with intense grief for wasted years.
+          physical: The sharp sting of blistered, electrical-burned palms grounding her in physical reality.
+        processing: She recognizes that salvation lies not in conquering the cosmos through divine right, but in humbly understanding its immutable laws.
+      dilemma:
+        options:
+        - choice: Retain the administrative mantle to guide the crew through the coming judicial tribunals back on Earth.
+          cost: Facing imprisonment and public degradation upon eventual repatriation.
+          risk: Her broken authority may incite riots among lower-deck laborers seeking immediate retribution.
+        - choice: Abdicate all rank and submit herself unconditionally to the engineering council led by Basuki and Nnadi.
+          cost: Total loss of status, protection, and legal standing under terrestrial law.
+          risk: Creating an anarchic leadership vacuum in the middle of a critical mechanical crisis.
+      decision:
+        chosen_option: Submit her administrative codes to the engineering council and take her place as an ordinary crew survivor.
+        rationale: Hierarchy is dead; the survival of the megastructure requires technical competence and collective humility, not liturgical rank.
+        new_goal: Assist the engineers in manually disengaging the physical hydraulic latches across the outer boom.
+    context: CC
+  - scene:
+      goal:
+        description: Basuki and Nnadi lead an emergency void-walk team to mechanically blow the seized explosive latches on the collector booms.
+        stakes:
+          external: If the latches fail to detonate, the dying siphon boom will whip the habitat rings into the photosphere.
+          internal: Basuki must conquer his terror of void exposure within a blistering coronal flare.
+      conflict:
+        opposition:
+          type: environment
+          description: A blizzard of superheated relativistic electrons and twisting magnetic flux sheets raking the open exterior trusses.
+        escalation:
+          beats:
+          - The automated pyrotechnic circuits short out, forcing Basuki to crawl out along the unshielded boom with a manual charge.
+          - A secondary coronal burst melts Basuki's auto-blocking belay line, leaving him held only by hand magnets.
+          - Nnadi anchors himself against a support girder and manually heaves an umbilical lifeline across the plasma wake to catch him.
+      disaster:
+        outcome: Success with cost
+        consequence:
+          plot: The manual charge blows the boom clean away, saving the habitat rings from being dragged down, but venting the residual fuel reserves into space.
+          character: Basuki achieves an absolute mastery of his craft, purging his lingering fear of stellar violence.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Exhilarating, breathtaking euphoria at defying sudden death.
+          physical: A deep, shaking exhaustion in his muscles while ozone-tinged recycled oxygen fills his helmet.
+        processing: He realizes the megastructure has survived its death sentence, yet is now adrift and unmoored in the high corona.
+      dilemma:
+        options:
+        - choice: Fire the reserve reaction thrusters to arrest their drift and stabilize in a high parking orbit.
+          cost: Depleting the absolute final reserves of breathable air compression energy.
+          risk: Thruster plumes could ignite unburned plasma pockets trapped along the outer hull.
+        - choice: Let the megastructure ride the thermodynamic convection currents of the star's expansion wave.
+          cost: Surrendering all calculated orbital predictability and drifting blindly across the corona.
+          risk: Miscalculating stellar currents could drop them straight through the magnetic transition layer.
+      decision:
+        chosen_option: Permit the megastructure to ride the convective expansion currents of the star.
+        rationale: Fighting the star's dynamic forces with rigid engines is what nearly destroyed them; harmony with convective currents is their only viable path.
+        new_goal: Establish precise telemetry tracking to navigate the station along the star's natural buoyant thermal swells.
+    context: EC
+  - scene:
+      goal:
+        description: Xochitl attempts to decipher the deep acoustic harmonic to calculate a stable drift vector through the expanding stellar envelope.
+        stakes:
+          external: Misreading the harmonic frequency will drift the habitat directly into a catastrophic sub-surface shockwave.
+          internal: Xochitl must prove her life's work—that the star is undergoing a magnificent, organic respiration—under immediate pressure.
+      conflict:
+        opposition:
+          type: system
+          description: Degraded sensor arrays and screaming thermal noise obscuring the deep-layer helioseismic signals.
+        escalation:
+          beats:
+          - The spectral analyzer overloads with saturated noise, blinding three out of four telemetry quadrants.
+          - Xochitl switches from visual tracking to raw acoustic audio feeds, listening directly to the star's interior soundscape.
+          - She identifies a repeating rhythmic signature that matches the predicted nucleosynthetic dredge-up cycle.
+      disaster:
+        outcome: Success
+        consequence:
+          plot: Xochitl maps the harmonic respiration of Kappa Ceti, unlocking an exact navigational vector that rides the stellar convective envelope safely.
+          character: Xochitl feels an ecstatic vindication, transforming her relationship with the universe from exploiter to participant.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Serene transcendence and awe in the presence of cosmic mystery.
+          physical: Tears of relief welling in her eyes, floating away in tiny spheres in the zero-g cockpit.
+        processing: She understands that the acoustic frequency was never an anomaly or malfunction; it was the star's physical awakening, announcing an irreversible evolutionary epoch.
+      dilemma:
+        options:
+        - choice: Keep the navigation models secret to preserve absolute control among the core engineering survivors.
+          cost: Distrust and paranoia lingering among the remaining six thousand habitat residents.
+          risk: Losing navigation capability if Xochitl or Basuki are incapacitated by radiation sickness.
+        - choice: Broadcast the harmonic maps and scientific reality across all open channels to every laborer and survivor.
+          cost: Permanently shattering all remnants of social order, religious comfort, and cartel governance.
+          risk: Spreading sudden existential despair to people unready to accept humanity's insignificance before the cosmos.
+      decision:
+        chosen_option: Broadcast the acoustic maps and stellar reality openly across all station comms.
+        rationale: Truth and collective comprehension are the only foundation upon which a sane, enduring survivor community can function.
+        new_goal: Transmit the harmonic resonance files to the entire station and coordinate a unified navigational response.
+    context: IC
+  - scene:
+      goal:
+        description: Basuki, Xochitl, Tenzin, and Nnadi unite the entire habitat crew to trim the solar latten sails, aligning the station with the star's rhythmic pulse.
+        stakes:
+          external: Improper sail alignment will result in thermal ablation and orbital decay into the lower photosphere.
+          internal: The crew must collectively let go of their desire to conquer and exploit, accepting absolute vulnerability within the stellar environment.
+      conflict:
+        opposition:
+          type: environment
+          description: The crushing heat, blinding photoluminescence, and magnetic shear of Kappa Ceti's open corona beating upon the unmoored station.
+        escalation:
+          beats:
+          - Thermal sensors register temperatures creeping toward the structural limits of the latten alloy.
+          - Crew members from every deck—laborers, engineers, and former liturgists—manually haul the sail rigging cables in rhythm.
+          - A massive convective surge lifts the station, testing every weld and seam as the megastructure tilts into the solar wind.
+      disaster:
+        outcome: Success
+        consequence:
+          plot: The Latten Ring smoothly enters the buoyant thermal flow, drifting safely and indefinitely upon the star's rhythmic convective currents without the need for mining tethers.
+          character: The survivors realize they have crossed from an extractive prison into a symbiotic relationship with the star.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Peaceful equilibrium and communal reverence.
+          physical: The cessation of violent mechanical vibration, replaced by a deep, musical hum resonating gently through the decking.
+        processing: They comprehend that the Latten Ring is no longer an industrial machine or a temple of exploitation, but a wandering vessel cradled by the solar breath.
+      dilemma:
+        options:
+        - choice: Prepare an automated SOS beacon to summon terrestrial recovery fleets to rescue them from the corona.
+          cost: Surrendering their freedom and returning the station to cartel exploitation and theological tyranny.
+          risk: Recovery ships might attempt to re-establish the rigid siphons and trigger total stellar collapse.
+        - choice: Remain permanently within the photosphere as self-sustaining solar voyagers, severed forever from Earth.
+          cost: Giving up all connection to terrestrial civilization, family, and planetary comforts.
+          risk: Enduring permanent isolation in one of the most hazardous environments in the known galaxy.
+      decision:
+        chosen_option: Remain permanently within the coronal skim as autonomous solar voyagers.
+        rationale: The old world of dogma, extraction, and servitude cannot survive here; they have discovered a new way of living in balance with stellar majesty.
+        new_goal: Cultivate the Chiloe arches, maintain the resonant drift, and begin charting a new civilization along the solar tides.
+    context: MC
+  discourse:
+    narration:
+      voice: third_person_heterodiegetic
+      level: extradiegetic
+      time: ulterior
+      focalisation: zero_omniscient
+      reliability: reliable
+    language:
+      tone: contemplative, industrially tactile, and philosophically austere
+      diction: technical_scientific
+      figures_of_speech:
+      - liturgical metaphor comparing plasma harvesting to sacrificial sacraments
+      - mechanistic personification of stellar hydrodynamic convection
+      - chiasmus contrasting institutional ownership with thermodynamic reality
+      mode_balance: balanced
+      sentence_rhythm: syncopated_variable
+      foregrounding: Juxtaposing arcane ecclesiastical vocabulary with rigorous plasma physics and macro-engineering vernacular to defamiliarize industrial labor in deep space.
+      symbolism:
+      - The Latten Ring as a gilded cage of human hubris
+      - The convective stellar pulse as involuntary cosmological vitality
+      - The auto-blocking belay device as the precarious illusion of human control
+  pov: third_person_omniscient
+  image_prompt: A massive, intricate megastructure ring composed of dull latten brass and titanium scaffolding, hovering closely over the golden-white, violently churning photosphere of a pulsating star. Enormous magnetic siphons draw glowing arcs of stellar plasma toward harvesting hubs. Industrial gantries, hydraulic conduits, and habitat drums reflect harsh amber coronal light, surrounded by delicate webs of stabilizing tethers against the black void of space.
+  aesthetic:
+    art_style: Syd Mead industrial futurism architectural concept painting with precision mechanical forms
+    color_palette: "sterile clinical: surgical ceramic white, glacial frost blue, and polished chrome"
+    composition: dramatic symmetrical one-point perspective corridor receding infinitely into the unknown
+    lighting: blinding searchlight beams piercing through perpetual toxic rain and industrial steam
+    mood: claustrophobic cybernetic paranoia in a dystopian surveillance labyrinth
+    subject_matter: An infinitely receding industrial transmission corridor inside the Latten Ring megastructure, choked with steam and framed by imposing brass bulkheads
+    prompt: A dramatic symmetrical one-point perspective looking down an endless, vaulted industrial corridor deep within a star-mining megastructure. Gigantic brass-hued structural ribs and distressed dropforge bulkheads recede infinitely toward a blinding golden vanishing point. Overhead, harsh cybernetic searchlights and mechanical surveillance arrays pierce through billowing plumes of high-pressure industrial steam and oily condensation drizzle. Dangling power umbilicals, auto-blocking safety cables, and grease-slicked catwalks flank the wet floor. Volumetric amber-gold glare from a stellar corona slices through distant bismuth-shielded vision ports, casting stark silhouettes across the dark carbon-plated architecture in an atmosphere of claustrophobic cybernetic paranoia.
+  cover_path: cover.png
+meta:
+  science_field:
+    name: Stellar Astronomy
+    description: Stars
+  genre:
+    name: Stellar Engineering Fiction
+    description: A hard science fiction subgenre centered on advanced civilizations directly exploring, harvesting, and manipulating stars, emphasizing stellar engineering, Dyson megastructures, star-lifting, and the life cycles of celestial bodies.
+  vocabs:
+  - lex_category: noun.act
+    word: Eucharist
+    definition: a Christian sacrament commemorating the Last Supper by consecrating bread and wine
+  - lex_category: noun.act
+    word: duster
+    definition: a pitch thrown deliberately close to the batter
+  - lex_category: adj.all
+    word: bestubbled
+    definition: having a short growth of beard
+  - lex_category: adj.all
+    word: resolved
+    definition: determinedexplained or answered
+  - lex_category: verb.motion
+    word: jaywalk
+    definition: cross the road at a red light
+  - lex_category: verb.motion
+    word: plough on
+    definition: continue moving forward
+  - lex_category: noun.object
+    word: auto-blocking belay device
+    definition: a metal plate with an elongated slot for the bight to go through and then a carabiner is attached so that when pull from the climber occurs the carabiner will be pulled to lock off the device.
+  - lex_category: noun.object
+    word: Lake St. Clair
+    definition: a lake between Ontario and Michigan; connected with Lake Huron and Lake Erie
+  - lex_category: noun.substance
+    word: latten
+    definition: brass (or a yellow alloy resembling brass) that was hammered into thin sheets; formerly used for church utensils
+  - lex_category: noun.substance
+    word: polyvinyl acetate
+    definition: a vinyl polymer used especially in paints or adhesives
+  - lex_category: verb.social
+    word: prosecute
+    definition: conduct a prosecution in a court of lawbring a criminal action against (in a trial)carry out or participate in an activity; be involved in
+  - lex_category: noun.location
+    word: Wrangell-St. Elias National Park
+    definition: the largest national park of the United States; located in Alaska
+  - lex_category: noun.location
+    word: Chiloe
+    definition: the largest Chilean island and the only one to be settled; located off south-central Chile
+  - lex_category: noun.quantity
+    word: K
+    definition: the basic unit of thermodynamic temperature adopted under the Systeme International d'Unitesthe cardinal number that is the product of 10 and 100a unit of information equal to 1000 bytesa unit of information equal to 1024 bytes
+  - lex_category: noun.quantity
+    word: square
+    definition: the product of two equal terms
+  - lex_category: noun.relation
+    word: hyponymy
+    definition: the semantic relation of being subordinate or belonging to a lower rank or class
+  - lex_category: verb.communication
+    word: tittle-tattle
+    definition: speak (about unimportant matters) rapidly and incessantly
+  - lex_category: verb.weather
+    word: rain buckets
+    definition: rain heavily
+  - lex_category: verb.change
+    word: singe
+    definition: burn superficially or lightlybecome superficially burned
+  - lex_category: verb.change
+    word: dynamize
+    definition: make more dynamicmake (a drug) effective
+  - lex_category: noun.artifact
+    word: vis-a-vis
+    definition: small sofa that seats two people
+  - lex_category: noun.artifact
+    word: hydraulic transmission system
+    definition: a transmission that depends on a hydraulic system
+  - lex_category: noun.cognition
+    word: ethicism
+    definition: a doctrine that ethics and ethical ideas are valid and important
+  - lex_category: noun.motive
+    word: Christ Within
+    definition: a divine presence believed by Quakers to enlighten and guide the soul
+  - lex_category: noun.possession
+    word: nonpayment
+    definition: act of failing to meet a financial obligationloss resulting from failure of a debt to be paid
+  - lex_category: noun.time
+    word: ephemera
+    definition: something transitory; lasting a day
+  - lex_category: noun.time
+    word: future date
+    definition: a particular day in the future that is specified as the time something will happen
+  - lex_category: adj.ppl
+    word: tittering
+    definition: being or sounding of nervous or suppressed laughter
+  - lex_category: verb.creation
+    word: think of
+    definition: devise or invent
+  - lex_category: verb.creation
+    word: dropforge
+    definition: forge with a dropforge
+  - lex_category: noun.attribute
+    word: inefficacy
+    definition: a lack of efficacy
+  - lex_category: noun.attribute
+    word: weightlessness
+    definition: the property of being comparatively small in weight
+  - lex_category: noun.event
+    word: creaking
+    definition: a squeaking sound
+  - lex_category: noun.event
+    word: foundering
+    definition: (of a ship) sinking
+  - lex_category: verb.consumption
+    word: stuff
+    definition: overeat or eat immodestly; make a pig of oneself
+  - lex_category: verb.consumption
+    word: squander
+    definition: spend extravagantly
+  - lex_category: adverb.all
+    word: by rights
+    definition: ""
+  - lex_category: adverb.all
+    word: involuntarily
+    definition: ""
+  - lex_category: noun.process
+    word: germination
+    definition: the process whereby seeds or spores sprout and begin to grow
+  - lex_category: noun.process
+    word: state change
+    definition: a change from one state (solid or liquid or gas) to another without a change in chemical composition
+  - lex_category: noun.state
+    word: hepatoma
+    definition: carcinoma of the liver
+  - lex_category: noun.state
+    word: pseudosmallpox
+    definition: a mild form of smallpox caused by a less virulent form of the virus
+  - lex_category: verb.perception
+    word: deodorise
+    definition: eliminate the odor from
+  - lex_category: noun.communication
+    word: ticket
+    definition: a commercial document showing that the holder is entitled to something (as to ride on public transportation or to enter a public entertainment)a label written or printed on paper, cardboard, or plastic that is attached to something to indicate its owner, nature, price, etc.a summons issued to an offender (especially to someone who violates a traffic regulation)a list of candidates nominated by a political party to run for election to public offices
+  - lex_category: noun.person
+    word: Injun
+    definition: (slang) offensive term for Native Americans
+  - lex_category: noun.shape
+    word: pipe
+    definition: a hollow cylindrical shape
+  - lex_category: adj.pert
+    word: pectoral
+    definition: of or relating to the chest or thorax
+  - lex_category: adj.pert
+    word: oaten
+    definition: of or related to or derived from oats
+  - lex_category: verb.cognition
+    word: deal
+    definition: take into consideration for exemplifying purposes
+  - lex_category: verb.contact
+    word: grave
+    definition: shape (a material like stone or wood) by whittling away at itcarve, cut, or etch into a material or surface
+  - lex_category: noun.group
+    word: episcopate
+    definition: the collective body of bishops
+  - lex_category: noun.phenomenon
+    word: repulsive force
+    definition: the force by which bodies repel one another
+  - lex_category: noun.phenomenon
+    word: ballistics
+    definition: the trajectory of an object in free flight
+  - lex_category: verb.possession
+    word: double
+    definition: make a demand for (a card or suit)
+  - lex_category: verb.stative
+    word: loiter
+    definition: be about a place without any apparent purpose
+  - lex_category: verb.stative
+    word: check out
+    definition: be verified or confirmed; pass inspection
+  adverb_theme: by rights, involuntarily
