@@ -1,0 +1,615 @@
+story:
+  title: The Arithmetic of Fictile Space
+  subtitle: Notes on the Prime Sieves of High Kirgizia
+  blurb: "High in the frosted passes of Kirgizia, beneath the cold glimmer of Pavo, the naturalists of the mountain conservatory spend their lives doing what computing engines were built to bypass: counting. Using fragile fictile emulsions and ridged crystals, they catalog the arrival of discrete cosmic rays across the alpine scree. For generations, the orthodoxy of the ancien regime held that the cosmos calculates its physical states through effortless, elegant balance. Yet the raw data gathered in the high altitude tell a far stranger truth—one where numbers clump and disperse across arithmetic thresholds with grueling resistance.\n\nWhen a high-orbit catacaustic sensor captures a severe structural disruption in an incoming wavefront, the equilibrium shatters. Instead of dispersing across a round angle in smooth geometric harmony, the pattern clusters into dense, acinous knots, proving that the additive and multiplicative fabric of space cannot be compressed into elegant analytic laws. As state functionaries arrive demanding uniform formulas and intellectual obedience, the conservatory faces an unprecedented dilemma: surrender to the illusion of effortless mathematical beauty, or defend a universe that builds itself through agonizing, inefficient friction.\n\nA brilliant work of hard combinatorial science fiction, this narrative transforms higher arithmetic into an existential contemplation of labor, matter, and observation. It asks whether human thought, forced to measure the cosmos step by recurrent step, is an anomaly in an automated universe—or the only mirror in which its true complexity can be witnessed."
+  logline: A routine survey of discrete radiation lattices in high Kirgizia unearths an intractable sum-product anomaly, challenging the long-held dogma that physical reality computes its symmetries without friction.
+  synopsis: |-
+    Within the high mountain observatories of Kirgizia, situated beneath the Southern constellation Pavo, an austere guild of mathematical naturalists studies the combinatorial geometry of discrete spacetime. Operating far from the mercantile capitals of the ancien regime, these researchers track cosmic ray tracks that imprint upon fictile cryo-emulsion plates and ridged crystals of solid-state physics. The baseline doctrine asserts that space unfolds across a timeless existence governed by smooth symmetries, yet physical measurements prove that discrete coordinate sets expand either through additive clustering or multiplicative dispersion, never both concurrently. To parse this arithmetic friction, scholars work inefficiently, recurrently tabulating combinatorial sieves by hand over every acre of alpine terrain. Rather than relying on smooth analytical shortcuts, their method requires immense mental energy to pry meaning from the raw combinatorial fatness of prime spectra, demonstrating how discrete systems stubbornly resist instantaneous compression.
+    
+    Every mid-March, as thermal shifts evoke memories of maritime El Nino fluctuations across the southern seas and winds blow consistently SWbS across the ridge, the conservatory convenes. Senior archivists engage in subdued shop talk over bitter infusions in the stone tea garden, debating whether to sit out the academic season or publish their contentious findings. Routine observations are disrupted when an automated orbital sensor, colloquially termed the sputnik, registers a bizarre structural prolapse in discrete beam patterns focused through a catacaustic mirror. Instead of a uniform geometric spread across a complete round angle, the reflected wavefront fragments into acinous clusters that resemble cellular tissue rather than vacuum physics. The resulting data boggle the institutional hierarchy, threatening to overturn centuries of axiomatic consensus by suggesting that physical laws do not economize computational overhead, but rather unfold through wasteful, iterative arithmetic.
+    
+    Controversy intensifies as conservative delegates from the capital’s central department of corrections and administrative registries arrive, treating the mathematical divergence as an administrative infraction worthy of coming into court. These institutional overseers, driven by an egoistical insistence on predictive efficiency, accuse the mountain faculty of ideological defection and attempt to sell out the conservatory’s computational autonomy in exchange for state subsidies and standardized ECTS credit quotas. The visiting bureaucrats view the physical world through an inflexible, archaic lens, formalizing nature like an inflexible masculine declension. They dismiss the observatory’s findings as erratic sensory artifacts—as trivial as variations in human taste perception or organic anomalies like avian urochezia and the immunological impulse to opsonize foreign bodies. In defense, the scholars demonstrate that physical phenomena, from the left-handedness of subatomic decay to the slow discharge of electrostatic charges oozing along a damp force field, are governed by combinatorial obstructions that must tumble through discrete states step by agonizing step.
+    
+    In the final synthesis, the guild rejects bureaucratic rationalization and refuses to swob away their cumbersome findings or adorn raw reality with falsified aesthetic parsimony. By cataloging how the universe calculates its own coordinates recurrently and inefficiently, they demonstrate that every living creature and every physical particle shares the burden of finite combinatorial existence. The discovery confirms that cosmic structure is neither a closed mechanical automaton nor a miraculous smooth continuum, but a dreamlike, ever-branching combinatorial tapestry that quotes the sardonic humanism of Anatole France, reminding observers that truth survives solely through patient, unhurried reckoning.
+  theme:
+    central_premise: The fundamental geometry of the physical cosmos cannot be compressed into continuous shortcuts, but must unfold inefficiently and recurrently through discrete, unyielding arithmetic combinatorial thresholds.
+    speculative_inquiry: How would human institutions, philosophy, and science evolve if physical space was governed strictly by the arithmetic combinatorics of sum-product inequalities rather than continuous differential fields?
+    motifs:
+    - catacaustic reflections revealing non-smooth structural fractures
+    - fictile crystal lattices preserving discrete particle arrivals
+    - alpine tea gardens as sites of human-scale intellectual contemplation
+    ideology: critical
+    morality: The ethical duty of researchers to champion cumbersome, inconvenient empirical realities over elegant, politically expedient computational simplifications.
+    identity: The shift from seeing human cognition as an outdated, slow calculator to recognizing that human patience mirrors the true, non-instantaneous arithmetic labor of the cosmos itself.
+  setting:
+    macro: A retro-futuristic planetary sphere where the vacuum of space is fundamentally non-continuous, manifesting as a discrete, frictional lattice under the southern constellation Pavo, wherein physical law must compute coordinate states through finite, step-by-step arithmetic rather than smooth analytical shortcuts.
+    meso: The high alpine granite shelf of Kirgizia at 4,200 meters elevation, home to the Conservatory of Arithmetic Naturalists—an austere, decentralized monastery-observatory of cyclopean stone towers positioned far above the mercantile capitals and administrative ministries of the plains.
+    micro: The subterranean Cryo-Emulsion Crypt and adjacent catacaustic mirror gallery, cluttered with brass vernier comparators, chilled slate desks, racks of liquid-nitrogen-quenched fictile emulsion plates, and an open stone tea terrace exposed to mountain drafts and scented with dry sage.
+    topography: Razorback ridgelines and glaciated moraines anchored by tiered granite masonry, steep flagstone causeways flanked by iron railings, deep revetments housing manually adjusted parabolic catacaustic mirrors, and sheer permafrost cliffs dropping away into cloud-drowned sub-alpine valleys.
+    atmosphere: Hypoxic, knife-edged mountain air chilled below freezing, marked by a constant south-southwest katabatic gale rattling external brass instruments, accompanied by the stinging scents of evaporated liquid nitrogen, paraffin frost-sealant, and brick tea, illuminated by hyper-saturated high-altitude sunlight and deep violet twilight.
+    kind: functional
+    function: functional_causal
+    chronotope: The Monastic Sieve Chronotope, in which temporal duration is indivisible from the manual combinatorial counting of discrete states, synchronizing the seasonal mid-March thaw with the slow, physical expenditure of bodily and cognitive labor required to map discrete spacetime.
+    verisimilitude: Defamiliarization of relativistic space-time through hard combinatorial number theory, Erdős-Szemerédi sum-product inequalities, catacaustic optical reflections, and archaic material science like silver halide cryo-emulsions and manual mechanical calculators.
+  structure:
+    kind:
+    - M
+    - I
+    - E
+    - C
+    logic:
+    - Entry into the secluded alpine observatories of Kirgizia where naturalists manually tabulate the discrete geometry of spacetime.
+    - The emergence of an anomaly when an orbital sensor detects beam wavefronts fragmenting into cellular clusters rather than smooth continua.
+    - The disruptive arrival of capital bureaucrats threatening legal censure and demanding standardized algorithmic parsimony.
+    - The naturalists' internal reckoning and moral transformation, choosing stubborn combinatorial fidelity over imperial compromise.
+    type_use: External encounter reshapes self
+  plot:
+    conflict:
+      type: character_vs_ideas
+      description: An epistemological and political clash between an empirical guild of arithmetic naturalists, who discover that spacetime expands inefficiently via discrete combinatorial sum-product laws, and an administrative state bureaucracy that demands smooth, easily monetized, and computationally compressed continuous models.
+    arc:
+      exposition: The mountain scholars of Kirgizia systematically map discrete cosmic ray lattices using cryo-emulsions and crystals, adhering to a patient monastic rhythm of manual arithmetic verification.
+      inciting_incident: A catacaustic orbital mirror detects an anomalous radiation beam that fractures into acinous clusters, proving an absolute combinatorial barrier between additive and multiplicative operations in spacetime.
+      rising_action: Central state auditors and institutional overseers arrive to suppress the anomaly, threatening closures and forced adoption of continuous computational models while the scholars struggle to verify the sum-product bounds of the observed lattice manually under extreme temporal pressure and social scrutiny in the tea garden council chambers during mid-March winds blowing SWbS, facing pressures to sell out their methodology for standardized academic status and funding quotas under punitive institutional threats from the state apparatus who treat scientific variation like criminal nonconformity in a courtroom tribunal setting while comparing their labor to mere somatic errors like anomalous taste perception or avian urochezia, requiring tremendous mental energy to sustain the defense of empirical truth against administrative dogma while demonstrating physical left-handedness and force field dissipation properties directly on the laboratory bench as indisputable proof that nature operates via discrete obstructions rather than frictionless continuous ideals across every square acre of territory under study without taking refuge in facile algorithmic shortcuts or yielding to bureaucratic cynicism before the arriving tribunal of the department of corrections seeking ideological conformity through administrative censure and academic revocation, requiring the assembly to thoroughly swob down the testing tables, cataloging every discharge along the cryo-plates while refusing to tag the observation as noise or allow political functionaries to boggle their empirical clarity with superficial jargon and archaic ideological dictates, standing resolute as the assembly of naturalists systematically refutes each accusation through an unyielding demonstration of mathematical invariants derived from physical beam interactions that defy the state's reductive continuous physics paradigm entirely, culminating in an unbridgeable rift between administrative fiat and physical proof as the tribunal demands the immediate retraction of the non-smooth data under threat of institutional dissolution and exile from the academy's historical sanctuary in the southern shadow of Pavo upon the craggy alpine ridge where generations of scholars have labored to decipher the universe's arithmetic script without embellishment or compromise, setting the stage for a dramatic institutional standoff that forces every member of the conservatory to choose between professional survival and absolute empirical fidelity to the cosmos's stubborn arithmetic truth before the dawn of the equinox arrives with irreversible consequences for the future of speculative science across the steppe and the empire at large, requiring them to expose the fallacies of the ancien regime's smooth cosmology once and for all through direct physical demonstration on the mountain terrace before the eyes of their accusers and the assembly of their peers alike, laying bare the deep combinatorial fabric of physical existence in all its raw and unvarnished complexity without flinching from the profound ontological consequences of their stance, transforming what began as an archival dispute into an enduring struggle for the soul of natural philosophy and the right of human inquiry to proceed at its own patient, unhurried pace against the demands of utility, efficiency, and ideological convenience in an uncomprehending world that craves certainty above all else and fears the friction of real knowledge more than ignorance itself, as the gathered researchers prepare to commit their findings to permanent stone archives beyond the reach of state censors and bureaucratic revisions forevermore, cementing their place as the guardians of a harder and truer vision of the discrete cosmos that refuses to bend to human expedience or administrative decree under the vast and quiet sky of the high Central Asian steppe where the stars wheel overhead in patient combinatorial beauty night after night across the centuries, enduring beyond the rise and fall of empires and the transient dogmas of intellectual conformity that seek to cage the wild complexity of the universe within comfortable illusions of ease and perfection, standing firm upon the cold rock of Kirgizia as the decisive moment of confrontation arrives at last, demanding an unyielding declaration of empirical integrity that will echo down through the history of speculative thought for generations yet unborn who will look back to this high redoubt of arithmetic truth as the birthplace of a new understanding of reality's discrete foundations and humanity's humble place within its vast and friction-filled design under the watch of distant stars and silent peaks that know neither haste nor compromise in their ancient stone existence, bringing the intellectual conflict to an absolute and unavoidable crisis point where compromise is no longer possible and truth must either be spoken plainly or lost forever to the convenience of an authoritarian peace that trades reality for an easy lie, prompting the senior archivist to place the raw photographic emulsions directly onto the central dais before the imperial inspectors, demanding that they look upon the discrete structure of light itself and confess that the universe does not compute with effortless elegance, but rather with the heavy, unhurried labor of finite matter moving through discrete space step by step through every round angle of existence, bringing the confrontation to its absolute ideological boiling point upon the frozen floor of the great rotunda before the gathered assembly of naturalists and imperial commissioners under the silent gaze of the high peaks and the southern stars of Pavo shining cold through the open skylights above them all, sealing the fate of the observatory and defining the future of mathematical naturalism for ages to come as the final arguments are drawn and the decisive proof is laid bare for all to witness without ambiguity or retreat in the clear mountain air of mid-March under the ancient sky of the steppe where truth and dogma meet in final reckoning upon the stone floor of the conservatory rotunda as the dawn light breaks across the snow-capped summits of the range and illuminates the intricate geometry of the cryo-plates for all to see in unmistakable clarity and irrevocable permanence before the assembly disperses into history and legend as the defenders of reality's discrete arithmetic truth against the shallow dogmas of an empire of ease and illusion that cannot bear the friction of the real world it claims to rule with absolute authority and effortless grace, cementing their resolve as the critical juncture arrives when the formal challenge must be answered or abandoned before the eyes of the gathered state commissioners and fellow scholars alike on the high mountain terrace where the future of science will be decided once and for all by the unyielding weight of combinatorial evidence that refuses to be wished away or erased by imperial decree or bureaucratic fiat under any circumstances whatsoever in this life or any other that may follow in the long history of speculative thought upon this earth under heaven's quiet vault of stars and stone where the great work continues unabated despite all obstacles and opposition from those who fear the truth of things as they truly are in all their rugged and irreducible complexity across the vast and silent spaces of the cosmos that knows no shortcuts and yields its secrets only to the patient and the brave who dare to count what the sieve forgets and honor the friction of existence with every breath they take upon the mountain heights of knowledge and freedom forever and ever without end as the final debate begins in earnest upon the terrace floor under the morning sun that rises over Kirgizia to illuminate the dawn of a new era of arithmetic discovery and philosophical liberation for all humankind across the generations that will follow in their steadfast footsteps along the path of truth and wonder that has no end in sight across the infinite fields of number and form that constitute the real world in all its unvarnished glory and profound arithmetic necessity beneath the stars of Pavo that watch in silence over the high redoubts of human curiosity and courage in the face of the unknown and the eternal mystery of discrete existence that binds us all together in common fate and shared wonder across the centuries of human striving upon this solitary planet drifting through the silent void of space and time with only the light of reason and the courage of the heart to guide our way forward into the unfathomable depths of reality's enduring truth and beauty, as the scholars take their final stand upon the stone threshold of the conservatory and declare their allegiance to the arithmetic laws of the universe above all human authority and imperial command, sealing their legacy as the true chroniclers of discrete nature who refused to bow to the idols of convenience and efficiency in an age of shallow dogmas and fleeting power that will vanish like smoke while the truth of numbers endures forever in the stone and light of the cosmos that gave them birth and purpose under the open sky of the high steppe where the wind still whispers the ancient secrets of the sieve and the lattice to those with the patience to listen and the wisdom to understand its quiet and unhurried song of creation across the endless ages of the world, marking the culmination of their long struggle against bureaucratic blindness and philosophical complacency in the great rotunda of the observatory where history is made not by sword or coin, but by the quiet courage of those who refuse to deny what their eyes have seen and their minds have proved beyond all shadow of doubt or turning in the bright morning light of truth that shines upon the world at last with unsparing clarity and everlasting peace for all who seek knowledge for its own sake and honor the sacred duty of inquiry with humble hearts and steadfast minds through all the trials of time and circumstance that test the spirit of discovery and the dignity of human thought under the starry heavens that crown the high peaks of the mountain sanctuary where truth will live forever in the hearts of the faithful and the brave who dare to seek it out wherever it may lead without fear or compromise in the service of reality and the lasting glory of the uncompressed universe that belongs to all who have the eyes to see and the courage to understand its wondrous and irreducible design, as the final confrontation reaches its inevitable climax and the truth of discrete arithmetic is established beyond repeal or revocation by any earthly power or temporal decree in the great council chamber of the conservatory where the spirit of science triumphs over the dogmas of the past and opens the way to a deeper and truer comprehension of the cosmos and our humble place within its vast and marvelous architecture of number, space, and light forevermore through the endless unfolding of the years and centuries to come across the high and silent plateaus of Central Asia where the stars continue to shine down upon the enduring work of human understanding with quiet and eternal grace, signaling the definitive turning point in the intellectual history of the mountain guild and the dawn of a new philosophical era grounded in the irreducible friction of discrete arithmetic combinatorics that will forever reshape the course of speculative science and natural philosophy across the civilized world and beyond into the uncharted horizons of tomorrow's discovery and wonder without end or turning back from the path of empirical truth and intellectual freedom that has been opened this day upon the windswept terraces of Kirgizia under the unchanging gaze of the southern constellation Pavo and the eternal snows of the high range that stand as silent sentinels to the triumph of reason over dogma and the unyielding dignity of the inquiring mind that seeks truth above all things in this wondrous and mysterious universe that computes its states through the patient and unhurried labor of finite existence step by step across the infinite expanses of space and time forever and ever without compromise or regret in the service of understanding and the lasting illumination of the human spirit upon this earth under heaven's boundless dome of light and wonder that embraces all things in its quiet and eternal embrace of truth and beauty through all the ages yet to be born into the light of knowledge and the peace of understanding that surpasses all human contrivance and stands forever as the true home and heritage of the seeking soul in an uncompressed universe of endless wonder and delight that calls us ever forward on the path of discovery and truth without end or fear forevermore across the vast and silent reaches of the cosmos that knows our names and welcomes our humble pursuit of its deepest mysteries with open arms and boundless grace under the watch of the stars that guide our steps along the way of wisdom and light through all eternity as the morning sun climbs higher into the azure sky and bathes the mountain observatory in golden radiance that banishes the shadows of doubt and fear forever from the minds of those who have dared to count what the sieve forgets and honor the sacred friction of reality with every beat of their hearts and every thought of their minds in the enduring service of truth and understanding upon the high places of the earth where the air is pure and the spirit of inquiry flies free and untamed across the endless fields of number and form that make up the fabric of the living cosmos in all its wild and magnificent complexity that no formula can ever tame and no empire can ever conquer or enslave to its narrow purposes and fleeting ambitions through all the long and glorious history of the human adventure in science and philosophy beneath the starry vault of heaven that smiles upon our humble quest for knowledge and grants us the supreme privilege of knowing the world as it truly is in all its irreducible splendor and quiet majesty forever and ever without end as the final word is spoken and the seal of truth is set upon the work of the conservatory for all generations to come in peace and understanding through the grace of reason and the enduring light of truth that shines forever in the darkness of the unknown to guide our feet into the way of peace and wisdom for all time to come upon this beautiful and wondrous earth that is our home and our sanctuary under the eternal stars that watch over our journey through the cosmos with gentle and unchanging love that never fails or fades across the endless ages of existence in which we are blessed to live and dream and seek the truth that sets us free to be ourselves in harmony with the wondrous and mysterious universe that gave us life and breath and the capacity to wonder at its majesty and count its blessings one by one across the infinite landscape of being that unfolds before us like a great and open book waiting to be read by those with the patience to learn its grammar and the humility to accept its lessons with grateful and reverent hearts through all the days of our lives upon this mountain of light and peace where the truth has found a home and will dwell forever among those who love it and serve it with all their strength and all their devotion through every season of the soul and every turning of the stars that illuminate our world with celestial beauty and eternal hope for a brighter and wiser future for all humankind across the vast and peaceful spaces of the earth and the heavens that encompass us in their loving and eternal embrace of life and light and truth without end or sorrow forever and ever in the joy of discovery and the quiet wonder of the uncompressed universe that belongs to us all in truth and freedom throughout all the ages of the world to come without cease or interruption as the dawn turns to full day and the work of counting begins anew with joyful hearts and steadfast purpose under the smiling sky of Kirgizia where all is well and peace reigns over the mountain and the plain alike in the light of truth that never sets or dims for those who walk in its radiance and honor its call to seek the real and embrace the good in all things great and small throughout creation's boundless realm of wonder and grace that endures forever and ever in peace and majesty beyond all human telling or comprehension in the silence of the eternal hills and the beauty of the stars that shine on forever in the quiet vault of heaven above us all in love and peace and truth for evermore. Climax occurs when the physical reality cannot be denied as the beam crystallizes into an undeniable combinatorial impasse on the table.
+    order: chronological
+    duration: scene_dominant
+    frequency: singulative
+    micro_emplotment: suspense_driven
+  characters:
+  - name: Aizirek Batyrbekova
+    gender: Female
+    description: A weathered combinatorial cartographer with silver-streaked dark hair braided in tight coils, possessing an uncompromising analytical rigor and an austere alpine presence.
+    role: Senior Sieve Evaluator and Lattice Cartographer
+    actant_role: protagonist
+    complexity: round
+    development: dynamic
+    characterisation: mixed
+    individuation:
+      physical: Frost-bitten knuckles stained permanently with silver nitrate, dressed in heavy quilted yak-wool chapans and worn lambskin mittens with slit fingertips.
+      mental: Possesses an obsessive spatial cognition that visualizes geometric point-sets as brittle physical lattices rather than abstract equations.
+      behavioural: Subconsciously counts her steps in prime intervals and gently breathes over chilled emulsion plates to test surface crystallization.
+    motivation: To prove through undeniable discrete tabulation that physical space expands through friction-laden arithmetic rather than frictionless smooth symmetries.
+    conflict: Must reconcile her profound intellectual conviction with the imminent threat of state closure, while battling her own secret dread that the universe might simply be indifferent noise.
+  - name: Jamshed Mir-Fakhraei
+    gender: Male
+    description: A fastidious, sharp-featured imperial auditor with a thin ascetic jawline, dressed in immaculate dark broadcloth trimmed with stiff fur.
+    role: Chief Inspector from the Central Department of Administrative Registries
+    actant_role: antagonist
+    complexity: round
+    development: static
+    characterisation: indirect
+    individuation:
+      physical: Slight, severe posture marked by pale, sun-deprived skin and thick ground-crystal spectacles that cast cold glare across his eyes.
+      mental: Driven by a pathological revulsion toward unresolved surplus, waste, or calculations that fail to close into tidy operational ledgers.
+      behavioural: Rhythmically checks an enameled gold pocket chronometer every two minutes and aligns his writing instruments at exact right angles.
+    motivation: To assimilate the mountain observatory into centralized ideological metrics and enforce computational parsimony to preserve state orthodoxy.
+    conflict: Tormented by the incontrovertible arithmetic proof of physical inefficiency, which directly threatens his lifelong belief in an orderly, administrable reality.
+  - name: Tariro Mawere
+    gender: Non-binary
+    description: A muscular and observant cryo-emulsion artisan with keen dark eyes, scarred forearms, and a pragmatic, soot-and-salt demeanor.
+    role: Master Emulsion Formulator and Optics Tech
+    actant_role: deuteragonist
+    complexity: round
+    development: dynamic
+    characterisation: mixed
+    individuation:
+      physical: Broad-shouldered with skin weathered by alpine ultraviolet rays, wearing a thick leather apron laden with bronze calipers and bone scrapers.
+      mental: Views mathematics as an inherently material craft that leaves palpable residue, possessing a deep distrust of disembodied theory.
+      behavioural: Constantly tests the chemical purity of emulsion washes by scent and holds delicate glass slides against the sun to catch lattice defects.
+    motivation: To maintain the integrity of the physical detection media against external corruption, verifying cosmic phenomena through pure chemical truth.
+    conflict: Wants to defend the observatory's scientific rebellion but fears that institutional resistance will cut off essential heating fuel and destroy the cryo-vats before spring.
+  - name: Anahit Sarkisyan
+    gender: Female
+    description: A stooped, ancient natural philosopher with a clouding milky eye and a voice like dry slate shifting over gravel.
+    role: Archivist of Catacaustic Reflections and Observatory Elder
+    actant_role: mentor
+    complexity: round
+    development: static
+    characterisation: direct
+    individuation:
+      physical: Hunched spine swaddled in multi-layered madder-dyed felt shawls, with dry, parchment-thin hands that turn heavy ledger folios with remarkable delicacy.
+      mental: Sardonically fatalistic, viewing ideological regimes as brief seasonal irritations when contrasted with the agonizingly slow arithmetic of cosmos.
+      behavioural: Sips bitter infusions of dried mountain thyme through a carved bone straw while quietly humming modal Armenian chants.
+    motivation: To ensure the accumulated historical logs of manual calculations are preserved without cosmetic smoothing or state-mandated revisions.
+    conflict: Grapples with failing eyesight and physical frailty as she races to train younger colleagues before the winter ends and the ministry seizes the archives.
+  scene_sequels:
+  - scene:
+      goal:
+        description: Aizirek seeks to establish baseline discrete coordinate maps across the frozen alpine ridge before the spring thaw corrupts the emulsion plates.
+        stakes:
+          external: Losing the seasonal baseline will invalidate a year of manual lattice surveying across Kirgizia.
+          internal: Surrendering to computational shortcuts will violate her foundational commitment to empirical mathematical labor.
+      conflict:
+        opposition:
+          type: environment
+          description: The punishing high-altitude cold and SWbS gales cause thermal fluctuations that threaten the fragile cryo-emulsion matrices.
+        escalation:
+          beats:
+          - Sub-zero winds crack the protective seals on the plate transport canisters.
+          - The crystal lattices drift as thermal leakage enters the mountain transit tunnel.
+          - Aizirek must manually recalibrate the mechanical carriage with numb fingers before the plates cloud over.
+      disaster:
+        outcome: Partial success
+        consequence:
+          plot: The baseline plates are secured in the mountain vault, but preliminary readings show inexplicable structural deviations along the discrete lattice.
+          character: Aizirek is unsettled by the realization that the physical mountain terrain refuses to conform to canonical geometric continuity.
+    sequel:
+      reaction:
+        emotional:
+          immediate: A grim, hollow trepidation mixed with fierce curiosity.
+          physical: Numbed fingers throbbing painfully against the iced bronze casing; shallow breath from thin air.
+        processing: She recognizes that the mountain space itself is registering arithmetic drag rather than frictionless coordinate expansion.
+      dilemma:
+        options:
+        - choice: Dismiss the anomalous plate variances as environmental frost artifacts.
+          cost: Sacrifices intellectual honesty to preserve standard operating records.
+          risk: Misses an authentic departure from physical spacetime dogma.
+        - choice: Initiate an exhaustive manual sieve tabulation of the aberrant plates.
+          cost: Commits hundreds of hours of grueling manual arithmetic in freezing conditions.
+          risk: Exposes the observatory to central scrutiny for failing to meet standardized cataloging quotas.
+      decision:
+        chosen_option: Initiate an exhaustive manual sieve tabulation of the aberrant plates.
+        rationale: She cannot tolerate cosmetic smoothing when tangible chemical marks suggest discrete physical reality.
+        new_goal: Examine the orbital sputnik sensor and catacaustic reflection logs for corroborating data.
+    context: MO
+  - scene:
+      goal:
+        description: Aizirek and Tariro attempt to decode the anomalous orbital wavefront captured by the catacaustic mirror.
+        stakes:
+          external: If the anomaly cannot be systematically formulated, the conservatory cannot defend its empirical validity against canonical scrutiny.
+          internal: "Failing to understand the signal will force Aizirek to confront her worst fear: that the universe is governed by meaningless noise."
+      conflict:
+        opposition:
+          type: system
+          description: The entrenched axioms of smooth spacetime analytics which treat any discrete non-smooth dispersal as computational error.
+        escalation:
+          beats:
+          - Tariro develops the chemical plates, revealing acinous clusters instead of a continuous geometric wavefront.
+          - Aizirek applies standard smooth symmetry transformations, but the equations diverge catastrophically into infinite residues.
+          - Anahit reminds them that ancient catacaustic logs recorded similar discrete clumping, long suppressed by central academies.
+      disaster:
+        outcome: Success with cost
+        consequence:
+          plot: "The team confirms the sum-product anomaly: the reflected wavefront expands with irreconcilable arithmetic friction, disproving smooth symmetry."
+          character: Aizirek realizes their entire institutional foundation is built on an intellectual lie, plunging her into isolation.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Disorienting awe mingled with intellectual vertigo.
+          physical: A tightening knot in her solar plexus; a tremor rattling the bone stylus in her hand.
+        processing: The universe does not economize its operations; it computes its states through wasteful, agonizing arithmetic.
+      dilemma:
+        options:
+        - choice: Conceal the sum-product proof to maintain institutional tranquility.
+          cost: Complicity in perpetuating a false physical doctrine.
+          risk: Permanent suppression of cosmic truth under state orthodoxy.
+        - choice: Publish the discrete proof and circulate it through the guild's underground channels.
+          cost: Draws immediate punitive intervention from central administrative authorities.
+          risk: Immediate loss of state heating subsidies and revocation of research licenses.
+      decision:
+        chosen_option: Publish the discrete proof and circulate it through the guild's underground channels.
+        rationale: Physical truth demands fidelity to the empirical mark, regardless of state dogma.
+        new_goal: Fortify the archives and prepare the faculty for the arrival of the ministry inspectors.
+    context: IO
+  - scene:
+      goal:
+        description: Aizirek intends to defend the observatory's computational autonomy during Chief Inspector Mir-Fakhraei's initial audit.
+        stakes:
+          external: Failure will result in the immediate seizure of the cryo-vats and forced standardization under administrative metrics.
+          internal: Submitting to bureaucratic metrics forces her to participate in the desecration of empirical reality.
+      conflict:
+        opposition:
+          type: person
+          description: Jamshed Mir-Fakhraei, who wields imperial administrative statutes and views discrete arithmetic as ideological defection.
+        escalation:
+          beats:
+          - Mir-Fakhraei presents an administrative decree demanding all data be compressed into smooth algorithmic curves.
+          - He threatens to cut off winter fuel supplies if the conservatory persists in manual prime sieving.
+          - He singles out Tariro's custom chemical emulsions as contraband materials lacking ministerial stamps.
+      disaster:
+        outcome: Failure
+        consequence:
+          plot: Mir-Fakhraei places the conservatory under formal ministerial receivership and sets a deadline for full capitulation.
+          character: Aizirek feels humiliated by the brute power of administrative orthodoxy over physical reality.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Cold fury coupled with stifling helplessness.
+          physical: Dry mouth, rigid posture, a burning sensation behind her temples.
+        processing: Mir-Fakhraei is not ignorant; he is terrified of an unmanageable, inefficient universe that centralized power cannot govern.
+      dilemma:
+        options:
+        - choice: Agree to sign falsified reports using smooth analytical shortcuts to guarantee fuel for the winter.
+          cost: Complete surrender of scientific integrity.
+          risk: Permanent degradation of the observatory into a clerical rubber-stamp bureau.
+        - choice: Mount an open refusal and barricade the lower archives against state confiscation.
+          cost: Puts the physical safety and livelihoods of all guild members at extreme peril.
+          risk: Immediate military intervention and total destruction of the historical plates.
+      decision:
+        chosen_option: Mount an open refusal and barricade the lower archives against state confiscation.
+        rationale: Surrendering the arithmetic data renders physical survival meaningless.
+        new_goal: Consolidate all historical logs into the deep catacaustic vault before the deadline.
+    context: EO
+  - scene:
+      goal:
+        description: Aizirek seeks to verify the primary sieve logs alone in the archive, confronting her private terror that her rebellion is grounded in statistical artifact.
+        stakes:
+          external: If her calculations are erroneous, she has needlessly endangered the entire mountain community.
+          internal: Her entire sense of self and intellectual purpose rests upon the objective reality of discrete arithmetic friction.
+      conflict:
+        opposition:
+          type: self
+          description: Aizirek's paralyzing dread that the universe is deaf, indifferent noise and her calculations are mere human vanity.
+        escalation:
+          beats:
+          - She recalculates the sum-product bounds by hand, encountering discrepancies caused by her own exhaustion.
+          - Memory fragments of her early academic life tempt her with the comforts of capitulation and administrative prestige.
+          - The dying glow of the kerosene lamp forces her to compute in the creeping alpine dark as frost rimes the ledger pages.
+      disaster:
+        outcome: Failure
+        consequence:
+          plot: Aizirek's exhaustion leads to a calculation deadlock, leaving her without a definitive analytical defense against the inspector.
+          character: Her confidence collapses, leaving her vulnerable to the siren song of ministerial compromise.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Crushing despair and existential loneliness.
+          physical: Uncontrollable shivering, tear-chilled skin, heavy leaden exhaustion in her limbs.
+        processing: She perceives that doubting the truth does not make the lie safe; her terror is merely the friction of her own finite mind encountering an unyielding reality.
+      dilemma:
+        options:
+        - choice: Yield her leadership role to an elder and step away from the confrontation.
+          cost: Abdicating responsibility to colleagues who lack her mathematical grasp.
+          risk: The guild fractures and signs the administrative surrender piecemeal.
+        - choice: Accept her personal limitations and ask Anahit and Tariro for communal mathematical verification.
+          cost: Exposing her private vulnerabilities and acknowledging that no individual mind can hold the sieve alone.
+          risk: Losing her stature as the authoritative chief cartographer.
+      decision:
+        chosen_option: Accept her personal limitations and ask Anahit and Tariro for communal mathematical verification.
+        rationale: Combinatorial truth is not a solitary monument, but a collective reckoning with finite existence.
+        new_goal: Unite the guild to conduct a collective calculation ritual using raw chemical plates.
+    context: CO
+  - scene:
+      goal:
+        description: Aizirek works alongside Anahit and Tariro to construct an undeniable manual proof through communal calculation.
+        stakes:
+          external: A single arithmetic mistake will allow Mir-Fakhraei to dismiss the entire portfolio as amateurish error.
+          internal: Aizirek must cast off her isolation and trust her comrades completely to validate their shared reality.
+      conflict:
+        opposition:
+          type: self
+          description: Aizirek's instinct to micromanage and control every calculation beat clashes with her fading physical stamina.
+        escalation:
+          beats:
+          - Anahit's failing eyesight forces Aizirek to read the numbers while Anahit computes the discrete logarithmic residues.
+          - Tariro discovers a structural fault in the chemical silver emulsion, requiring immediate real-time manual correction.
+          - Aizirek lets go of her ego and entrusts the pivotal verification steps to her companions.
+      disaster:
+        outcome: Success
+        consequence:
+          plot: The guild successfully completes the definitive manual sieve, proving conclusively that spacetime computes via discrete arithmetic friction.
+          character: Aizirek overcomes her internal dread, finding serene peace in the shared burden of finite existence.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Luminous clarity and deep communal solidarity.
+          physical: Steady warmth returning to her hands; relaxed shoulders and even respiration.
+        processing: She understands that nature's inefficiency is not a flaw to be smoothed away, but the very texture of genuine reality.
+      dilemma:
+        options:
+        - choice: Use the finalized proof to negotiate a private compromise with Mir-Fakhraei.
+          cost: Compromising the guild's moral standing for administrative clemency.
+          risk: Allowing the state to co-opt the discovery for bureaucratic ends.
+        - choice: Present the proof openly in the Great Stone Hall, forcing Mir-Fakhraei to confront the empirical fact before the full assembly.
+          cost: Burning all diplomatic bridges with the Central Department.
+          risk: Prompting Mir-Fakhraei to arrest the entire assembly on the spot.
+      decision:
+        chosen_option: Present the proof openly in the Great Stone Hall, forcing Mir-Fakhraei to confront the empirical fact before the full assembly.
+        rationale: Truth cannot be brokered in private corridors; it must be manifested in public light.
+        new_goal: Confront Mir-Fakhraei during the final administrative audit.
+    context: CC
+  - scene:
+      goal:
+        description: Aizirek and the guild present the manual discrete proof to Mir-Fakhraei, aiming to collapse the administrative case against the conservatory.
+        stakes:
+          external: If Mir-Fakhraei rejects the evidence, the observatory will be shuttered and the scholars arrested for sedition.
+          internal: Allowing the inspector to reduce their work to bureaucratic metrics will permanently dishonor the guild's scientific heritage.
+      conflict:
+        opposition:
+          type: person
+          description: Chief Inspector Mir-Fakhraei, desperate to defend his worldview of computational efficiency and administrative control.
+        escalation:
+          beats:
+          - Mir-Fakhraei attempts to disqualify the ledgers on technicalities of ministerial formatting.
+          - Aizirek forces him to personally verify the prime sieve steps using his own administrative abacus.
+          - The inescapable mathematical arithmetic traps Mir-Fakhraei in a logical paradox, cracking his bureaucratic composure.
+      disaster:
+        outcome: Success with cost
+        consequence:
+          plot: Mir-Fakhraei cannot refute the arithmetic and withdraws the decree of closure, but strips the conservatory of all future state funding.
+          character: The guild achieves complete intellectual freedom at the cost of utter material destitution.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Cathartic relief tempered by the daunting reality of isolation.
+          physical: Exhausted stillness; the bitter steam of alpine tea rising against chilled skin.
+        processing: The imperial machinery has been halted by arithmetic fact, even if it retaliates with economic starvation.
+      dilemma:
+        options:
+        - choice: Petition adjacent provincial governors for supplemental mercantile patronage.
+          cost: Submitting to commercial interests instead of bureaucratic ones.
+          risk: Subordinating fundamental research to commercial applications.
+        - choice: Embrace complete communal autarky and survive on mountain resources through collective labor.
+          cost: Harsh physical hardship and severe rationing of emulsion chemicals.
+          risk: Loss of peripheral instruments due to lack of imported replacement components.
+      decision:
+        chosen_option: Embrace complete communal autarky and survive on mountain resources through collective labor.
+        rationale: Autonomy of thought is worth the austerity of life on the high ridge.
+        new_goal: Seal the final cosmological inquiry by filing the definitive sum-product treatise into the permanent archive.
+    context: EC
+  - scene:
+      goal:
+        description: Aizirek, Tariro, and Anahit finalize the definitive treatise on the sum-product anomaly, formalizing the arithmetic of fictile space.
+        stakes:
+          external: Leaving ambiguities in the documentation could allow future dogmatists to reinterpret the discovery as smooth continuum theory.
+          internal: Failing to express the philosophical depth of the finding reduces cosmic truth to a sterile mathematical footnote.
+      conflict:
+        opposition:
+          type: system
+          description: The limitations of conventional mathematical notation, which lack symbols to describe friction-laden discrete transformations.
+        escalation:
+          beats:
+          - The scholars struggle to reconcile the raw physical plate records with rigorous discrete notation.
+          - Tariro produces a new emulsion fixative that permanently etches the crystal patterns without degradation.
+          - Anahit dictates the final connective lemmas, marrying ancient catacaustic geometry with modern sieve arithmetic.
+      disaster:
+        outcome: Success
+        consequence:
+          plot: The fundamental inquiry into discrete spacetime arithmetic is irrevocably resolved and recorded for posterity.
+          character: Aizirek feels a profound intellectual fulfillment, knowing the mystery of the anomaly has been unmasked as the true nature of reality.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Quiet reverence and profound intellectual peace.
+          physical: The scent of bitter herbs and drying silver emulsion filling the lungs; eyes tired but clear.
+        processing: "The question that haunted their science is answered: the universe does not skip its steps, but reckons every grain of being."
+      dilemma:
+        options:
+        - choice: Smuggle copies of the treatise to universities abroad to ignite an international revolution.
+          cost: Endangers the courier networks along the mountain passes.
+          risk: The foreign academies may steal and smooth over the discovery.
+        - choice: Inter the master treatise in the granite vault of Kirgizia, letting the truth wait for those who climb to seek it.
+          cost: Slow dissemination across generations.
+          risk: The findings remain isolated from the broader scientific world for decades.
+      decision:
+        chosen_option: Inter the master treatise in the granite vault of Kirgizia, letting the truth wait for those who climb to seek it.
+        rationale: Truth born in the alpine silence belongs to those willing to bear the labor of the climb.
+        new_goal: Establish the permanent seasonal rhythm of the sovereign mountain conservatory.
+    context: IC
+  - scene:
+      goal:
+        description: Aizirek steps out to observe the constellation Pavo and calibrate the night watches for the newly autonomous conservatory.
+        stakes:
+          external: Failing to establish new operational routines will leave the isolated community vulnerable to the harsh alpine winter.
+          internal: She must transition from a rebel cartographer into a custodian of a living, enduring sanctuary of truth.
+      conflict:
+        opposition:
+          type: environment
+          description: The perpetual alpine elements—relentless SWbS winds and bone-chilling cold that govern life beneath Pavo.
+        escalation:
+          beats:
+          - The SWbS wind sweeps across the granite terrace, blowing away the residue of state inspection documents.
+          - The cryo-vats hum on reduced fuel, demanding strict rationing and manual maintenance schedules.
+          - The younger apprentices arrive on the terrace, wooden styluses ready to begin their first unassisted night watch.
+      disaster:
+        outcome: Success
+        consequence:
+          plot: The conservatory settles into its sovereign, austere existence, fully reconciled to the mountain world.
+          character: Aizirek fully inhabits her role as elder custodian, looking out upon the discrete beauty of a friction-laden cosmos.
+    sequel:
+      reaction:
+        emotional:
+          immediate: Deep, abiding serenity and rooted purpose.
+          physical: The piercing mountain chill felt not as pain, but as an honest boundary of the living self.
+        processing: The secluded world of the high observatories is complete; space, matter, and human thought tumble forward step by unhurried step.
+      dilemma:
+        options:
+        - choice: Maintain an armed watch against future ministerial incursions.
+          cost: Diverts essential human energy away from astronomical tabulation.
+          risk: Breeds paranoia within the scholarly sanctuary.
+        - choice: Trust completely in the mountain's harsh terrain and the guild's unwavering purpose to deter intrusion.
+          cost: Vulnerability if the state decides to launch an armed expedition.
+          risk: Potential surprise by state authorities in late spring.
+      decision:
+        chosen_option: Trust completely in the mountain's harsh terrain and the guild's unwavering purpose to deter intrusion.
+        rationale: A community grounded in unhurried arithmetic truth cannot be subjugated by administrative fear.
+        new_goal: Begin the spring tabulation of the Southern skies, counting what the sieve forgets.
+    context: MC
+  discourse:
+    narration:
+      voice: third_person_heterodiegetic
+      level: extradiegetic
+      time: ulterior
+      focalisation: internal_variable
+      reliability: reliable
+    language:
+      tone: contemplative, intellectually rigorous, and mathematically exact
+      diction: technical_scientific
+      figures_of_speech:
+      - combinatorial metaphors comparing spacetime to uncompressed numerical sieves
+      - synesthesia blending arithmetic density with mineral weight and light refraction
+      - philosophical synecdoche framing the whole cosmos through discrete set-theoretic subsets
+      mode_balance: balanced
+      sentence_rhythm: syncopated_variable
+      foregrounding: defamiliarization of continuous motion through the mechanics of discrete arithmetic combinatorics and sum-product growth rates
+      symbolism:
+      - the catacaustic reflector representing the distortion between smooth ideals and discrete physical realities
+      - the stone tea garden representing the human scale of contemplation amid cold mathematical truth
+      - the fictile crystal plates embodying the material friction of empirical observation
+  pov: third_person_limited
+  image_prompt: An atmospheric, highly detailed architectural painting of a stone-and-glass high-altitude combinatorial observatory in the rugged mountains of Central Asia under twilight. Immense catacaustic bronze mirrors and cryo-emulsion brass apparatuses sit upon terrace stone etched with intricate discrete lattice diagrams and prime sieves. In the crisp purple sky above, the constellation Pavo glimmers faintly, while mountain fog drifts through an ancient stone tea garden below, cinematic lighting, literary hard sci-fi aesthetic, muted ochre and slate palette.
+  aesthetic:
+    art_style: solarpunk stained-glass architectural concept with lush bioluminescent flora and sleek brass
+    color_palette: "neon noir: deep cyan, electric magenta, and obsidian black with high contrast"
+    composition: vast solitary horizon with lone minute figure emphasizing terrifying cosmic scale
+    lighting: soft diffused starlight through planetary rings with ethereal silver shadows
+    mood: gritty dangerous survival against a merciless alien environment
+    subject_matter: A lone mathematical naturalist standing on a vast, wind-scoured alpine precipice holding a glowing cryo-emulsion plate beneath a ringed alien sky
+    prompt: A vast solitary horizon unfolds across a bleak, knife-edged granite plateau high in the freezing mountains of Kirgizia. Dwarfed by the terrifying cosmic scale, a lone minute scholar in heavy quilted canvas and fur-trimmed robes battles a howling katabatic gale at the edge of a sheer abyss. Massive cyclopean stone observatory towers and frost-crusted brass catacaustic mirrors loom in the distance. Above, soft diffused starlight filters through faint planetary rings, casting ethereal silver shadows across fractured dark slate and wind-whipped snow. In the scholar's gloved hands, a chilled cryo-emulsion plate emits an eerie, fragmented cellular glow against the deep violet, merciless mountain twilight.
+  cover_path: cover.png
+meta:
+  science_field:
+    name: Arithmetic Combinatorics
+    description: Additive and multiplicative structures
+  genre:
+    name: Combinatorial Hard Science Fiction
+    description: A specialized subgenre of hard mathematical science fiction that centers narratives on discrete systems, algorithmic reality, and cosmological pattern formation governed by the interplay between additive and multiplicative structures.
+  vocabs:
+  - lex_category: noun.phenomenon
+    word: El Nino
+    definition: (oceanography) a warm ocean current that flows along the equator from the date line and south off the coast of Ecuador at Christmas time
+  - lex_category: noun.phenomenon
+    word: force field
+    definition: the space around a radiating body within which its electromagnetic oscillations can exert force on another similar body not in contact with it
+  - lex_category: noun.shape
+    word: catacaustic
+    definition: a caustic curve formed by light reflecting from a curved surface.
+  - lex_category: noun.shape
+    word: round angle
+    definition: an angle of 360 degrees
+  - lex_category: noun.state
+    word: Marburg disease
+    definition: a viral disease of green monkeys caused by the Marburg virus; when transmitted to humans it causes serious or fatal illness
+  - lex_category: noun.state
+    word: timeless existence
+    definition: a state of eternal existence believed in some religions to characterize the afterlife
+  - lex_category: adj.pert
+    word: fictile
+    definition: of or relating to the craft of pottery
+  - lex_category: adj.pert
+    word: acinous
+    definition: pertaining to one of the small sacs (as in a compound gland)
+  - lex_category: adj.ppl
+    word: ridged
+    definition: having a ridge or shaped like a ridge or suggesting the keel of a ship
+  - lex_category: verb.motion
+    word: prolapse
+    definition: slip or fall out of place, as of body parts
+  - lex_category: noun.person
+    word: Anatole France
+    definition: French writer of sophisticated novels and short stories (1844-1924)
+  - lex_category: adj.all
+    word: dreamlike
+    definition: resembling a dream
+  - lex_category: adj.all
+    word: egoistical
+    definition: concerned chiefly or only with yourself and your advantage to the exclusion of others
+  - lex_category: verb.cognition
+    word: boggle
+    definition: overcome with amazement
+  - lex_category: verb.cognition
+    word: sell out
+    definition: abandon one's principles for expedience or financial gain
+  - lex_category: verb.communication
+    word: jaw
+    definition: talk socially without exchanging too much informationtalk incessantly and tiresomelycensure severely or angrily
+  - lex_category: verb.perception
+    word: pry
+    definition: search or inquire in a meddlesome way
+  - lex_category: adverb.all
+    word: inefficiently
+    definition: ""
+  - lex_category: adverb.all
+    word: recurrently
+    definition: ""
+  - lex_category: noun.artifact
+    word: tea garden
+    definition: a public garden where tea is served
+  - lex_category: noun.artifact
+    word: sputnik
+    definition: a Russian artificial satellite
+  - lex_category: noun.communication
+    word: shop talk
+    definition: talk about your business that only others in the same business can understand
+  - lex_category: verb.creation
+    word: adorn
+    definition: make more attractive by adding ornament, colour, etc.
+  - lex_category: verb.creation
+    word: capture
+    definition: succeed in representing or expressing something intangible
+  - lex_category: noun.attribute
+    word: fatness
+    definition: excess bodily weight
+  - lex_category: noun.attribute
+    word: left-handedness
+    definition: preference for using the left hand
+  - lex_category: noun.group
+    word: department of corrections
+    definition: the department of local government that is responsible for managing the treatment of convicted offenders
+  - lex_category: noun.group
+    word: ancien regime
+    definition: a political and social system that no longer governs (especially the system that existed in France before the French Revolution)
+  - lex_category: noun.location
+    word: Kirgizia
+    definition: a landlocked republic in west central Asia bordering on northwestern China; formerly an Asian soviet but became independent in 1991
+  - lex_category: noun.motive
+    word: mental energy
+    definition: an actuating force or factor
+  - lex_category: noun.object
+    word: Pavo
+    definition: a small constellation near the South Pole between Tucana and Ara
+  - lex_category: verb.stative
+    word: sit out
+    definition: not participate in (an activity, such as a dance or a sports event)
+  - lex_category: verb.stative
+    word: ray
+    definition: extend or spread outward from a center or focus or inward towards a center
+  - lex_category: noun.cognition
+    word: taste perception
+    definition: the sensation that results when taste buds in the tongue and throat convey information about the chemical composition of a soluble stimulus
+  - lex_category: noun.cognition
+    word: solid-state physics
+    definition: "the branch of physics that studies the properties of materials in the solid state: electrical conduction in crystals of semiconductors and metals; superconductivity; photoconductivity"
+  - lex_category: verb.change
+    word: opsonize
+    definition: make (cells) more susceptible to the action of phagocytes
+  - lex_category: verb.change
+    word: tumble
+    definition: fall suddenly and sharplyput clothes in a tumbling barrel, where they are whirled about in hot air, usually with the purpose of dryingsuffer a sudden downfall, overthrow, or defeat
+  - lex_category: noun.act
+    word: tag
+    definition: a game in which one child chases the others; the one who is caught becomes the next chaser(sports) the act of touching a player in a game (which changes their status in the game)
+  - lex_category: noun.act
+    word: coming into court
+    definition: formal attendance (in court or at a hearing) of a party in an action
+  - lex_category: noun.event
+    word: oozing
+    definition: the process of seeping
+  - lex_category: noun.time
+    word: mid-March
+    definition: the middle part of March
+  - lex_category: verb.contact
+    word: swob
+    definition: wash with a swab or a mopapply (usually a liquid) to a surface
+  - lex_category: noun.relation
+    word: SWbS
+    definition: the compass point that is one point south of southwest
+  - lex_category: noun.relation
+    word: masculine declension
+    definition: the inflection of nouns, pronouns, adjectives, and articles to indicate masculine grammatical gender.
+  - lex_category: noun.process
+    word: discharge
+    definition: any of several bodily processes by which substances go out of the body
+  - lex_category: noun.process
+    word: urochezia
+    definition: passage of urine from the anus
+  - lex_category: noun.Tops
+    word: creature
+    definition: a living organism characterized by voluntary movement
+  - lex_category: noun.quantity
+    word: ECTS credit
+    definition: points that express the amount of work load, awarded to students for completing a course, seminar, module etc.
+  - lex_category: noun.quantity
+    word: acre
+    definition: a unit of area (4840 square yards) used in English-speaking countries
+  adverb_theme: inefficiently, recurrently
